@@ -21,3 +21,11 @@ A PANTHEON translator is any program that reads a `.pa` description and turns it
 ## The hub
 
 The hub is the online service where people keep their characters' descriptions, so that any translator can load them. The first hub is PANTHEON's own server, now in development. Its code will be public, along with a C# client for Unity that connects apps to it.
+
+## Customization
+
+In PANTHEON, every physical trait of a character is a value on a continuous scale, not an item picked from a list. Instead of settling for the closest option available, a person can adjust each trait until the character looks the way they want, and the clothes follow every change of the body, so they keep fitting the character.
+
+The goal is to represent real human diversity, including both the extremes and some less common traits that can be essential to portray a character properly. Among many other traits, characters can be extremely short or tall, very thin or very heavy, with hair ranging from straight to very curly and skin ranging from the lightest to the darkest. Gender also varies continuously from feminine to masculine, and every new character starts in the middle of this scale, as neutral. This suits androgynous or genderless characters too, such as the angels and elves of fantasy literature.
+
+In PANTHEON Avatar Builder, this is done by combining several techniques, such as blend shapes, bone transformations and texture interpolation. New transformation techniques are added whenever they prove better suited to new customizations that can represent the wide diversity of human beings.
