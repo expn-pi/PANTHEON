@@ -33,3 +33,12 @@ In PANTHEON Avatar Builder, this is done by combining several techniques, such a
 ## Origin
 
 PANTHEON's principle goes back to 2004, when its author presented Corpos Virtuais (Virtual Bodies) as his undergraduate thesis: a program in C++ and OpenGL that drew people in 2D from a text description of their traits. PANTHEON keeps the same idea: describe the person, and let each program show them in its own way.
+
+## Current state
+
+- **Corpos Virtuais**: the first translator of the PANTHEON system, created in 2004. It is a program where 2D characters are created, and it is being updated to the latest changes in the notation.
+- **[PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is the app where 3D characters are created, and it can already be downloaded for Android on Google Play.
+- **PANTHEON server**: the first hub, online and in development.
+- **PANTHEON client**: a Unity package that will connect apps made with Unity to the hub. It is also in development.
+
+The repositories of Corpos Virtuais, the server and the client will be linked here as soon as they are public.
