@@ -37,7 +37,7 @@ PANTHEON's principle goes back to 2004, when its author presented, as his underg
 ## Current state
 
 - **PANTHEON Zep Tepi**: the first translator of the PANTHEON system, created in 2004. It is a program where 2D characters are created, and it is being updated to the latest changes in the notation.
-- **[PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is the app where 3D characters are created, and it can already be downloaded for Android on Google Play.
+- **[PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is an app where 3D characters are created, and it can already be downloaded for Android on Google Play.
 - **PANTHEON server**: the first hub, online and in development.
 - **PANTHEON client**: a Unity package that will connect apps made with Unity to the hub. It is also in development.
 
