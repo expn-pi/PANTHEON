@@ -32,7 +32,7 @@ In PANTHEON Avatar Builder, this is done by combining several techniques, such a
 
 ## Origin
 
-PANTHEON's principle goes back to 2004, when its author presented, as his undergraduate thesis, the program now called PANTHEON Zep Tepi: a program in C++ and OpenGL that drew people in 2D from a text description of their traits. PANTHEON keeps the same idea: describe the person, and let each program show them in its own way.
+PANTHEON's principle goes back to 2004, when its author presented, as his undergraduate thesis, the program now called PANTHEON Zep Tepi. Originally written in C, with OpenGL, it drew people in 2D from a text description of their traits. PANTHEON keeps the same idea: describe the person, and let each program show them in its own way.
 
 ## Current state
 
