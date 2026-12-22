@@ -32,20 +32,20 @@ In PANTHEON Avatar Builder, this is done by combining several techniques, such a
 
 ## Origin
 
-PANTHEON's principle goes back to 2004, when its author presented, as his undergraduate thesis, the program now called PANTHEON Zep Tepi. Originally written in C, with OpenGL, it drew people in 2D from a text description of their traits. PANTHEON keeps the same idea: describe the person, and let each program show them in its own way.
+PANTHEON's principle goes back to 2004, when its author presented, as his undergraduate thesis, the program now called [PANTHEON Zep Tepi](https://github.com/expn-pi/PANTHEONZepTepi). Originally written in C, with OpenGL, it drew people in 2D from a text description of their traits. PANTHEON keeps the same idea: describe the person, and let each program show them in its own way.
 
 ## Current state
 
-- **PANTHEON Zep Tepi**: the first translator of the PANTHEON system, created in 2004. It is a program where 2D characters are created, and it is being updated to the latest changes in the notation.
+- **[PANTHEON Zep Tepi](https://github.com/expn-pi/PANTHEONZepTepi)**: the first translator of the PANTHEON system, created in 2004. It is an open source program where 2D characters are created, and it is being updated to the latest changes in the notation.
 - **[PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is an app where 3D characters are created, and it can already be downloaded for Android on Google Play.
 - **PANTHEON server**: the first hub, online and in development.
 - **PANTHEON client**: a Unity package that will connect apps made with Unity to the hub. It is also in development.
 
-The repositories of PANTHEON Zep Tepi, the server and the client will be linked here as soon as they are public.
+The repositories of the server and the client will be linked here as soon as they are public.
 
 ## What's next
 
-- **Publishing the code of PANTHEON Zep Tepi**, and a new version of it that runs in web browsers, so that anyone can try a PANTHEON translator without installing anything.
+- **Remaking PANTHEON Zep Tepi to run in web browsers**, so that anyone can try a PANTHEON translator without installing anything.
 - **Connecting PANTHEON Avatar Builder to the hub**, so that people can keep their characters online and take them to other apps.
 - **PANTHEON Moai**, a new app with a stylized look, very different from PANTHEON Avatar Builder's. It will read the same descriptions, showing how the same character adapts to the art direction of each app.
 - **Publishing the notation's specification**, so that anyone can write their own translators.
