@@ -1,0 +1,12 @@
+# Only the documentation is versioned: everything else is ignored.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/LICENSE
+!/CLAUDE.md
+!/Docs/
+
+# Files that Windows creates inside folders
+Thumbs.db
+desktop.ini
