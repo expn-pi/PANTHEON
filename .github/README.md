@@ -6,7 +6,7 @@ PANTHEON is a system for creating and customizing avatars and humanoid character
 
 <!-- Image: avatar customization (GIF), to be added at the end. -->
 
-This repository presents the system and holds public information that other software can reference, such as the current [privacy policy](/README.md) of [PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon) on Google Play.
+This repository presents the system and holds public information that other software can reference, such as the current [privacy policy](/Translators/AvatarBuilder/Privacy.md) of [PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon) on Google Play.
 
 ## The notation
 
