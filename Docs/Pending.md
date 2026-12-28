@@ -17,8 +17,9 @@ Updated on 2026-12-28. These 13 subjects are what the documentation of this repo
 
 ### 3. Privacy policy and terms of use
 
-- Only the policy of PANTHEON Avatar Builder exists (fact). Each new app will need its own, and the accounts will need terms of use.
-- Delete `PrivacyPolicy`, in the root: it is an old version of the policy, with an example e-mail.
+- Only the policy of PANTHEON Avatar Builder exists, in `Translators/AvatarBuilder/Privacy.md` (fact). Each new app will need its own, and the accounts will need terms of use.
+- The root `README.md` is a temporary copy of that policy, because Google Play still links to it (fact). When the author says that Google Play uses the new address, the presentation moves from `.github/README.md` to the root `README.md`, in the place of the copy. It keeps its link to the policy, for whoever still opens the old address (decision).
+- With that move, the links to the presentation and what `CLAUDE.md` says about these files are updated (decision).
 
 ## The notation
 
