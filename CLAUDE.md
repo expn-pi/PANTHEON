@@ -77,10 +77,10 @@ Decisions, unless marked:
 - The programs of the system are listed in `.github/README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Avatar Builder, which is not on GitHub (fact).
 - When a subject of the system is written or changed here, Claude checks the documentation of the projects that deal with that subject, and only of those. It looks for what is left over there, because it is already written here, and for what disagrees with this repository.
 - Nothing counts as left over until the text here is on `main`. Before that, removing it from the other project would lose it.
-- Claude does not change the other projects. It advises the author to send a message to a conversation of that project, which makes the change by its own rules, and writes the message for him.
-- The message must make sense on its own, because the other conversation cannot see this one. It is in Portuguese and gives the file and the passage, the reason, the link to the text here, and a request to evaluate the change before making it.
+- Claude does not change the other projects. What the system asks of a program goes in `Translators/<program>/Docs/Pending.md`, which the conversations of that project read from GitHub. They evaluate each item and carry it out by their own rules.
+- Each item must make sense on its own, with the link to the text that explains it. It says what the program has to do, and never what was found in its project, because this repository is public and some of the others are not. What cannot be public goes in a message, in Portuguese, which Claude writes for the author to send.
 - When the two disagree, Claude shows the difference, and the author decides which one is right.
-- The messages, and what is found in the other projects, stay in the conversation: this repository is public, and some of the others are not.
+- An item leaves the list when the author says that it is done.
 - A conversation of another project that reads this repository follows the rules of its own project. The rules of this file are only for changes made here.
 
 ## The texts
@@ -110,6 +110,7 @@ Decisions:
 | `README.md` | The privacy policy of PANTHEON Avatar Builder |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
+| `Translators/AvatarBuilder/Docs/Pending.md` | What the system asks of PANTHEON Avatar Builder |
 
 ## Maintaining this file
 
