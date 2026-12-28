@@ -25,10 +25,10 @@ Updated on 2026-12-28. These 13 subjects are what the documentation of this repo
 
 ### 4. The specification
 
-- It has begun, in `Docs/Notation.md` (fact). It has the rules for the file, the parts of a trait, the average, the asymmetry and the names.
+- It has begun, in `Docs/Notation.md` (fact). It has the rules for the file, the parts of a trait, the average, the asymmetry and the names. It also has the colors of the body, which the programs can already use, without waiting for the list of the traits (decision).
 - **First, the list of the traits.** It will be made from the traits that already exist in PANTHEON Avatar Builder and in PANTHEON Zep Tepi, and from an analysis of the current notation of PANTHEON Avatar Builder (decision). Each project lists its own traits, and they are joined here (decision). PANTHEON Zep Tepi can only adopt the notation when this list is ready (fact).
 - **The tree of the body parts and their weights.** They must be good from the beginning, because changing them later changes characters that already exist (decision).
-- **`Curlyness` becomes `Curliness`** (decision). PANTHEON Avatar Builder needs to be told: it should write only the new name and keep reading the old one, which is in files that already exist.
+- **`Curlyness` becomes `Curliness`** (decision). PANTHEON Avatar Builder was already asked to write only the new name and to keep reading the old one, which is in files that already exist (fact).
 - **Asymmetry at more than one level.** To decide: how `Asymmetry` works when a part and the larger one that contains it both have it.
 - **Height by part** (hypothesis): `Height` is always the total, and each part has a `Length`, which is its proportion. It needs tests in a program before it becomes a rule.
 - **A format of its own** (hypothesis): the notation starts with JSON (decision). In the medium term, a simpler format could replace it, without quotes in the names and in the values, as long as it still reads the JSON files. JSON5 and Hjson already do something similar.
@@ -36,6 +36,7 @@ Updated on 2026-12-28. These 13 subjects are what the documentation of this repo
 ### 5. The reference values
 
 - What -1, 0 and 1 mean in each trait, so that the same character looks coherent in every program. The author will send prints of the models, to discuss them (decision).
+- The colors of the skin, the hair and the eyes are ready, in `Docs/Notation.md` (fact). Those of the eyes do not come from measurements of real people, but they are good enough to be the reference (decision).
 - **A conversion table** (hypothesis), between the scales and what people use to describe each other: meters, kilograms, body fat percentage. It would also explain the scales to those who make programs.
 - **Alternative notations** (hypothesis): with that table, a character could be described in those measures too. No program can interpret them well yet. To decide: whether they go in the file, which would make every program know them, or whether each program only converts them.
 
