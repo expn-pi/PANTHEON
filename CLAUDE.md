@@ -70,8 +70,9 @@ Decisions, unless marked:
   - the description of the idea of the system;
   - the notation, and the rules or protocols common to all the programs, so that they understand each other;
   - the list of the programs of the system, each with a link and, at most, a short description;
-  - the legal documents, such as the privacy policy, which Google Play links to at its current address.
-- The rules of code, in any language, and whatever belongs to a single program stay in the project of each program.
+  - the legal documents common to the whole system;
+  - the important public documents of each translator, such as its privacy policy. A translator can have its own folder for them, `Translators/<program>/`.
+- The rules of code, in any language, and whatever else belongs to a single program stay in the project of each program.
 - What each program interprets is in its own README.
 - This project decides and delegates, and does not do the work of the others. When something from the code of another project is needed, Claude asks the author to request it from a conversation of that project, which records it in its own documentation, and reads it there.
 - The programs of the system are listed in `.github/README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Avatar Builder, which is not on GitHub (fact).
@@ -86,8 +87,9 @@ Decisions, unless marked:
 ## The texts
 
 Decisions, unless marked:
-- The root `README.md` is the privacy policy of PANTHEON Avatar Builder. Google Play links to it, at `https://github.com/expn-pi/PANTHEON/blob/main/README.md` (fact). So the repository, the `main` branch and that file are never renamed, moved or taken offline.
-- The text of the policy is revised in the app's project, where the code can confirm it. When the author brings a new version, it is published here through a pull request.
+- The privacy policy of PANTHEON Avatar Builder is `Translators/AvatarBuilder/Privacy.md`. Google Play will link to it, at `https://github.com/expn-pi/PANTHEON/blob/main/Translators/AvatarBuilder/Privacy.md`. So the repository, the `main` branch and that file are never renamed, moved or taken offline.
+- For now, Google Play still links to the root `README.md` (fact). That file is a temporary copy of the policy, with the same text, and stays online until Google Play uses the new address.
+- The text of the policy, and how Google Play presents it, are handled in the app's project, where the code can confirm them. When the author brings a new version, it is published here through a pull request.
 - The presentation, in `.github/README.md`, is about the idea of the system, and not about what each app already does. The apps appear only as examples, with no comparison with other avatar generators.
 - The idea is told in detail and in good prose, with no advertising and nothing untrue. What is still in development is not presented as ready.
 - The texts always say gender, never sex. They make clear that it varies continuously, from feminine to masculine, and that every new character starts as neutral.
@@ -107,9 +109,10 @@ Decisions:
 | File | Content |
 |---|---|
 | `.github/README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
-| `README.md` | The privacy policy of PANTHEON Avatar Builder |
+| `README.md` | A temporary copy of the privacy policy of PANTHEON Avatar Builder |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
+| `Translators/AvatarBuilder/Privacy.md` | The privacy policy of PANTHEON Avatar Builder |
 | `Translators/AvatarBuilder/Docs/Pending.md` | What the system asks of PANTHEON Avatar Builder |
 
 ## Maintaining this file
