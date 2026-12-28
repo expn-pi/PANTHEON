@@ -104,3 +104,52 @@ For example, when `Fat` goes from 0.236 to 0.8, it covers 0.738 of the way that 
 - After version 1.0 is published, a name never changes its meaning, because the files that already exist depend on it.
 - A new trait can be added at any time. If it is physical, it uses the continuous scale from -1 to 1, with 0 as the middle and the default. It must also stay right when a program that does not know it changes the other traits.
 - A part can be divided into smaller ones at any time, because together they form its value. A new part beside the ones that already exist, or a different weight, needs a new version of the notation, because it would change characters that already exist.
+
+## The colors of the body
+
+The skin, the hair and the eyes have their own colors: `SkinColor`, `HairColor` and `EyeColor`. Each one has the same two traits:
+
+- `Melanin` is the amount of pigment. It goes from the lightest color, at -1, to the darkest, at 1.
+- `Hue` is the tint of that pigment. It goes from yellowish, at -1, to reddish, at 1.
+
+For example, these eyes are green:
+
+```json
+"EyeColor": {
+  "Melanin": { "Value": "-0.5" },
+  "Hue": { "Value": "-1" }
+}
+```
+
+The tables have the reference colors. For the values between them, the colors are interpolated.
+
+These colors are approximate. Each program can use similar ones, to suit its lighting and its style. Only the meaning of the values has to stay the same: the eyes of the example are green in every program.
+
+### Skin
+
+| `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
+|---|---|---|---|
+| -1 | `#E6CCA1` | `#E6B8A1` | `#E6AAA1` |
+| 0 | `#B8996B` | `#B2886B` | `#B27B6B` |
+| 1 | `#33220F` | `#331A10` | `#341811` |
+
+### Hair
+
+| `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
+|---|---|---|---|
+| -1 | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` |
+| -0.75 | `#C0C57B` | `#CC954E` | `#EE8549` |
+| 0 | `#877841` | `#593301` | `#A44316` |
+| 0.75 | `#3C2D1D` | `#26140A` | `#300D00` |
+| 1 | `#000000` | `#000000` | `#000000` |
+
+### Eyes
+
+| `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
+|---|---|---|---|
+| -1 | `#5C9A97` (blue-green) | `#5A8CB8` (blue) | `#8D99A4` (gray) |
+| -0.5 | `#6F8B45` (green) | `#8B7B4A` (hazel) | `#8C7566` (grayish brown) |
+| 0 | `#976A1F` (amber) | `#6E4524` (brown) | `#7A3A22` (reddish brown) |
+| 1 | `#2B1E0E` (almost black) | `#22130B` (almost black) | `#28100B` (almost black) |
+
+With very little pigment, the eyes are blue, and not white like the hair. The row at -0.5 is needed because a direct mix of blue and brown would be gray, instead of green or hazel.
