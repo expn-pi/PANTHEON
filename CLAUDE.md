@@ -28,7 +28,7 @@ Decisions, unless marked:
 - Do not waste tokens: read only what the task asks for, and do not make surveys that the author did not ask for.
 - Before researching on the web or starting a long task, say what would be done and why, and start only when the author explicitly allows it. He depends on the answers to continue other tasks. Quick things, such as re-reading a document of this repository or opening a file that he pointed out, do not need permission.
 - Running code is not this project's responsibility. Ask the author first, and only when the alternatives are much more work. The commands that read and change this repository are the exception.
-- When unsure how a tool behaves, research before instructing, and say what is confirmed and what is a guess.
+- When unsure how a tool behaves, ask to research it before instructing, and say what is confirmed and what is a guess.
 - In any evaluation, say what could not be evaluated, instead of guessing, with a short note, so that the author can guide Claude.
 - Names, texts and the state of the programs change often: re-read their current version instead of trusting earlier ones, including what this file says.
 - Re-read this file before writing any text for the repository. In a long conversation, the older part reaches Claude only as a summary, which leaves rules out (fact).
