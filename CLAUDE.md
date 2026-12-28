@@ -109,9 +109,10 @@ Decisions:
 | File | Content |
 |---|---|
 | `.github/README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
-| `README.md` | The privacy policy of PANTHEON Avatar Builder |
+| `README.md` | A temporary copy of the privacy policy of PANTHEON Avatar Builder |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
+| `Translators/AvatarBuilder/Privacy.md` | The privacy policy of PANTHEON Avatar Builder |
 | `Translators/AvatarBuilder/Docs/Pending.md` | What the system asks of PANTHEON Avatar Builder |
 
 ## Maintaining this file
