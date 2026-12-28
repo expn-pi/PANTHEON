@@ -70,8 +70,9 @@ Decisions, unless marked:
   - the description of the idea of the system;
   - the notation, and the rules or protocols common to all the programs, so that they understand each other;
   - the list of the programs of the system, each with a link and, at most, a short description;
-  - the legal documents, such as the privacy policy, which Google Play links to at its current address.
-- The rules of code, in any language, and whatever belongs to a single program stay in the project of each program.
+  - the legal documents common to the whole system;
+  - the important public documents of each translator, such as its privacy policy. A translator can have its own folder for them, `Translators/<program>/`.
+- The rules of code, in any language, and whatever else belongs to a single program stay in the project of each program.
 - What each program interprets is in its own README.
 - This project decides and delegates, and does not do the work of the others. When something from the code of another project is needed, Claude asks the author to request it from a conversation of that project, which records it in its own documentation, and reads it there.
 - The programs of the system are listed in `.github/README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Avatar Builder, which is not on GitHub (fact).
