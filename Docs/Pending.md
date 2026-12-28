@@ -1,6 +1,6 @@
 # Pending items
 
-Updated on 2026-12-24. These 13 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
+Updated on 2026-12-28. These 13 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
 
 ## For people in general
 
@@ -24,16 +24,27 @@ Updated on 2026-12-24. These 13 subjects are what the documentation of this repo
 
 ### 4. The specification
 
-- It does not exist yet (fact). It will have the structure of a `.pa` file, the traits, their ranges and default values, the version, and how to create new traits (decision).
-- Its base comes from the app's project (decision).
+- It has begun, in `Docs/Notation.md` (fact). It has the rules for the file, the parts of a trait, the average, the asymmetry and the names.
+- **First, the list of the traits.** It will be made from the traits that already exist in PANTHEON Avatar Builder and in PANTHEON Zep Tepi, and from an analysis of the current notation of PANTHEON Avatar Builder (decision). Each project lists its own traits, and they are joined here (decision). PANTHEON Zep Tepi can only adopt the notation when this list is ready (fact).
+- **The tree of the body parts and their weights.** They must be good from the beginning, because changing them later changes characters that already exist (decision).
+- **`Curlyness` becomes `Curliness`** (decision). PANTHEON Avatar Builder needs to be told: it should write only the new name and keep reading the old one, which is in files that already exist.
+- **Asymmetry at more than one level.** To decide: how `Asymmetry` works when a part and the larger one that contains it both have it.
+- **Height by part** (hypothesis): `Height` is always the total, and each part has a `Length`, which is its proportion. It needs tests in a program before it becomes a rule.
+- **A format of its own** (hypothesis): the notation starts with JSON (decision). In the medium term, a simpler format could replace it, without quotes in the names and in the values, as long as it still reads the JSON files. JSON5 and Hjson already do something similar.
 
 ### 5. The reference values
 
-- What -1, 0 and 1 mean in height, body, hair and colors, so that the same character looks coherent in every program.
+- What -1, 0 and 1 mean in each trait, so that the same character looks coherent in every program. The author will send prints of the models, to discuss them (decision).
+- **A conversion table** (hypothesis), between the scales and what people use to describe each other: meters, kilograms, body fat percentage. It would also explain the scales to those who make programs.
+- **Alternative notations** (hypothesis): with that table, a character could be described in those measures too. No program can interpret them well yet. To decide: whether they go in the file, which would make every program know them, or whether each program only converts them.
 
 ### 6. The clothes
 
 - The common names of the pieces, and what a program does when it does not have one of them.
+- These suggestions have not been discussed yet (hypothesis):
+  - What exists only in a piece goes inside it, such as the dots of a dress, with their own color.
+  - A choice is a field with a value, such as the closure of a sneaker: laces, zipper or velcro.
+  - A piece outside the common names says which one it resembles, such as `"Monocle": { "Like": "Round Glasses" }`. This way, a program knows what to show in its place, which part of the body it covers, and when another piece replaces it.
 
 ### 7. Example characters
 
@@ -43,7 +54,8 @@ Updated on 2026-12-24. These 13 subjects are what the documentation of this repo
 
 ### 8. How to write a translator
 
-- The minimum that it must understand, and what it does with the traits that it does not know.
+- What a program does with the traits that it does not know is already in `Docs/Notation.md` (fact). The minimum that it must understand is missing.
+- Each program still has to say in its own README what it interprets (decision).
 
 ### 9. The hub
 
