@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: December 28, 2026
+Last updated: December 30, 2026
 
 ## 1. About the Application
 PANTHEON Yetziat, by ARM-I, was designed to allow users to create and customize 3D characters. It is intended for users aged 13 and older and does not include sensitive content, advertisements, or paid features.
