@@ -72,7 +72,7 @@ Decisions, unless marked:
   - the list of the programs of the system, each with a link and, at most, a short description;
   - the legal documents common to the whole system;
   - the important public documents of each translator, such as its privacy policy. A translator can have its own folder for them, `Translators/<program>/`.
-- The rules of code, in any language, and whatever else belongs to a single program stay in the project of each program.
+- The rules of code, in any language, and whatever else belongs to a single program stay in the project of each program. This includes how a program builds the appearance that the notation asks for.
 - What each program interprets is in its own README.
 - This project decides and delegates, and does not do the work of the others. When something from the code of another project is needed, Claude asks the author to request it from a conversation of that project, which records it in its own documentation, and reads it there.
 - The programs of the system are listed in `.github/README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Avatar Builder, which is not on GitHub (fact).
@@ -93,6 +93,9 @@ Decisions, unless marked:
 - The presentation, in `.github/README.md`, is about the idea of the system, and not about what each app already does. The apps appear only as examples, with no comparison with other avatar generators.
 - The idea is told in detail and in good prose, with no advertising and nothing untrue. What is still in development is not presented as ready.
 - The texts always say gender, never sex. They make clear that it varies continuously, from feminine to masculine, and that every new character starts as neutral.
+- What the texts say about real people, such as measurements and studies, has a source. The data, the link and the date when it was checked go in `Docs/HumanData.md`.
+- The texts describe the appearance of people without names of diseases and without words that may offend.
+- Breasts and chest are different things, and one word never takes the place of the other.
 - The old name of PANTHEON Zep Tepi does not appear in this repository.
 - The description and the topics of the repository's page on GitHub follow these same rules.
 - The repository is public, so nothing personal or internal goes into it, such as the address of the server, security details or the paths of folders on the author's computer.
@@ -111,9 +114,11 @@ Decisions:
 | `.github/README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
 | `README.md` | A temporary copy of the privacy policy of PANTHEON Avatar Builder |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
+| `Docs/HumanData.md` | Data about real people that helped to define the notation, with the sources and the dates |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
 | `Translators/AvatarBuilder/Privacy.md` | The privacy policy of PANTHEON Avatar Builder |
 | `Translators/AvatarBuilder/Docs/Pending.md` | What the system asks of PANTHEON Avatar Builder |
+| `Translators/ZepTepi/Docs/Pending.md` | What the system asks of PANTHEON Zep Tepi |
 
 ## Maintaining this file
 

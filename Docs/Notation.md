@@ -20,10 +20,79 @@ A `.pa` file is a JSON text with the description of one character:
 }
 ```
 
-- Each trait has a `Value`, from -1 to 1. 0 is the middle of the scale and the default, so what is not in the file is worth 0.
+- Most traits have a `Value`, from -1 to 1, explained in [What the values mean](#what-the-values-mean). 0 is the default, so what is not in the file is worth 0.
 - Numbers are written in quotes.
 - A value out of the scale is shown as the closest end of it: 1.4 is shown as 1. The file keeps the original value until the person changes it.
 - `Portable Avatar Version` is the version of the notation. It changes only when programs made for the previous version would read the new files wrongly. New traits do not change it.
+
+## What the values mean
+
+The goal is to represent real human diversity, including the extremes, without big differences between how each program shows the same file. When a rule leaves a doubt, choose what allows more people and characters to be represented.
+
+Most traits have a value from -1 to 1, which says how the character must look. The exceptions come later in this section.
+
+- **0 is the trait as it is in ordinary people**: what is most common among the adults of the character's gender, considering the whole planet, and not only one country. For example, a woman with `Height` at 0 is as tall as an ordinary woman, and a man is as tall as an ordinary man. An approximation is enough, as long as it is not idealized. 0 is not the middle between the extremes, and it cannot be calculated from them.
+- **-1 and 1 are the extremes**: the least and the most of the trait that the program can show. They must reach at least what the table below says, so that the programs do not become too different from each other. Beyond that, they should be well exaggerated, as far as the program can build them and use them.
+- **The other values change the appearance gradually and continuously.** From -1 to 1, a larger value always shows more of the trait. How fast it changes is up to each program: it can speed up and slow down, or change in any other way. A linear change, from -1 to 0 and then from 0 to 1, should be the first choice, because it makes the programs more similar.
+
+How to build these appearances is up to each program. In this section, "must" is an obligation and "should" is advice.
+
+This table describes how the character must look for each trait listed in it.
+
+Only some traits are listed, and each row supposes that only its own trait was changed. The others stay at 0. When a row mentions people or characters, they are examples only of the trait of that row.
+
+| Trait | -1 | 0 | 1 |
+|---|---|---|---|
+| Hair size | bald | the most common for the gender | huge wavy hair, wider than the shoulders and down to the middle of the thighs |
+| `Fat`, the percentage of body fat | athletic, with very defined muscles and less body volume than at 0, like a marathon runner or Bruce Lee | ordinary, with a bit of a belly | at least close to 50%, like Goldlewis (Guilty Gear -Strive-), Rufus (Street Fighter), Earthquake (Samurai Shodown) and Ellie (Borderlands 2) |
+| `Muscles`, their volume and not their definition | far less than in someone who never exercises: arms and legs so thin that the elbows and the knees stand out | ordinary | at least those of the most muscular heavyweight bodybuilding champion, in proportion to the height |
+| `Height` | as short as [Chandra Bahadur Dangi](HumanData.md#height), the shortest adult ever recorded: about 0.55 m for a man and, in proportion, 0.51 m for a woman, and never a child | the most common for the gender | as tall as [Robert Wadlow](HumanData.md#height), the tallest adult ever recorded: about 2.7 m for a man and, in proportion, 2.5 m for a woman |
+| `Gender` | an ordinary woman | neutral | an ordinary man |
+
+### An example: the size of the hair
+
+Imagine a character 1.7 m tall, with completely straight hair, which is `Curliness` at -1. With the size at -1, the hair has 0 cm. With the size at 1, it goes almost down to the floor, so it has almost 1.7 m. The size of the hair is always in proportion to the height. This example shows three things:
+
+- **0 cannot be calculated from the extremes.** Their average would be about 85 cm, which is very long for a man and still long for a woman. Other traits work in a similar way, such as height, muscles and fat.
+- **An extreme stops where it would no longer be useful.** There are people with hair much longer than their own height. But it would be hard to animate in a game, it would get in the way of a crowd in a film, and it would waste material in a 3D print. Each program decides where its extremes stop, as long as they are exaggerated and reach what the table says.
+- **Many appearances depend on more than one trait.** The table describes the hair with `Curliness` at 0. With the size at 1, the hair only goes almost down to the floor if `Curliness` is at -1. If it is at 1, the hair is an enormous afro, wider than the shoulders. The same happens with the body, which depends on the gender, the height, the muscles and the fat.
+
+### When a program does not reach the table yet
+
+-1 and 1 are always the extremes of the program, even while they do not reach what the table says. For example, if the most muscular body that a program can show is the one of an ordinary athlete, that body is the 1, and the values between 0 and 1 go up to it. The README of the program says which extremes do not reach the table yet. This is only for what the program still cannot show, and not for a choice of style.
+
+### The genders
+
+A value has the same meaning for every gender, but the measure can change. With the hair size at -1, everyone is bald. With `Height` at 1, a woman is shorter than a man, in the same proportion as at 0.
+
+`Gender` itself varies continuously, from feminine to masculine, but it does not follow the rules of 0 and of the extremes:
+
+- **-1 is an ordinary woman and 1 is an ordinary man, with no exaggeration.** The other traits start from them. For example, a character with `Gender` at -1 and everything else at 0 must look like an ordinary woman.
+- **0 is the neutral gender**, between the feminine and the masculine, even though it is not the most common. Just by looking at the character, it must not be possible to say for sure whether it is a woman or a man.
+
+To leave this doubt, the neutral character:
+
+- must not have breasts or an Adam's apple, because seeing one of them is enough to deduce the gender. The chest is another thing: it still gains volume with `Fat` and `Muscles`, but without the shape of breasts;
+- must have the average height and the average hair size between a woman and a man, unless this makes it look like one of them;
+- should start from a mix of the woman and the man. The mix alone is not enough: it still has small breasts and part of the Adam's apple, and it [tends to look like a man](HumanData.md#gender);
+- should have a face that also leaves the doubt, if the faces of the program change with the gender.
+
+What people put on or take off, such as clothes, makeup or a beard, is not part of these rules.
+
+A program that does not have the neutral yet must show the values from -1 to 0 as a woman and the others as a man, without mixing them, and its README says so. The file keeps the original value.
+
+### The other exceptions
+
+- **The melanin of the hair:** the most common hair color is [black](HumanData.md#hair), but 0 does not describe it. This exception exists because black is already obtained with the largest value of `Melanin`, which is 1, whatever the `Hue` of the hair is.
+- **Traits without a scale:** some traits are only listed by name, such as the clothes. Their details may have a scale or not.
+
+### The combinations
+
+A program does not have to interpret every trait, and its README says which ones it does. But the traits that it interprets must appear in every character, and any combination of them must look right, with each trait still recognizable.
+
+For example, with `Muscles` at -1, the body is almost only skin and bones if `Fat` is also at -1. If `Fat` is at 1, it has a very large belly, and the arms and the legs are still thin.
+
+New characters should start with 0 in every trait that has a scale. This way, people only need to change the traits that they consider important to represent their character.
 
 ## The principles
 
@@ -102,7 +171,7 @@ For example, when `Fat` goes from 0.236 to 0.8, it covers 0.738 of the way that 
 - Names are in English and are registered in this document, so that two programs never use the same name for different things. The list is still to be made.
 - A program may test a trait that is not registered yet, but its name and its meaning may still change. They are only guaranteed after the trait is registered here.
 - After version 1.0 is published, a name never changes its meaning, because the files that already exist depend on it.
-- A new trait can be added at any time. If it is physical, it uses the continuous scale from -1 to 1, with 0 as the middle and the default. It must also stay right when a program that does not know it changes the other traits.
+- A new trait can be added at any time. If it is physical, it uses the continuous scale from -1 to 1, explained in [What the values mean](#what-the-values-mean). It must also stay right when a program that does not know it changes the other traits.
 - A part can be divided into smaller ones at any time, because together they form its value. A new part beside the ones that already exist, or a different weight, needs a new version of the notation, because it would change characters that already exist.
 
 ## The colors of the body
