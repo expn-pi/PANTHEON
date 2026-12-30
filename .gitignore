@@ -1,7 +1,6 @@
 # Only the documentation is versioned: everything else is ignored.
 /*
 !/.gitignore
-!/.github/
 !/README.md
 !/LICENSE
 !/CLAUDE.md
