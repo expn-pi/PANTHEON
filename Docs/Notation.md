@@ -1,8 +1,8 @@
 # The notation
 
-This document defines how a character is described in a `.pa` file, so that any program can read it and write it. It is a draft: it only has the rules already settled, and they may still change until version 1.0 is published. What is missing is in [Pending.md](Pending.md), and the idea behind the notation is in the [presentation](/.github/README.md).
+This document defines how a character is described in a `.pa` file, so that any program can read it and write it. It is a draft: it only has the rules already settled, and they may still change until version 1.0 is published. What is missing is in [Pending.md](Pending.md), and the idea behind the notation is in the [presentation](/README.md).
 
-It is based on the notation that PANTHEON Avatar Builder already uses, and PANTHEON Zep Tepi will adopt it.
+It is based on the notation that PANTHEON Yetziat already uses, and PANTHEON Zep Tepi will adopt it.
 
 ## The file
 

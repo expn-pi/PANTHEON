@@ -10,7 +10,7 @@ Facts, unless marked:
   - to be the main place where people in general learn about the system;
   - to be the reference for the author's other projects, so that what they say about the system stays coherent and does not need to be repeated in each one.
 - PANTHEON is the whole system, and not one of its apps: the notation, which describes humanoid characters, the translators, which turn a description into a character, and the hub, which keeps the descriptions. The presentation explains each part.
-- PANTHEON alone always means the system. Each program is called by its own name, such as PANTHEON Avatar Builder, the app published on Google Play (decision).
+- PANTHEON alone always means the system. Each program is called by its own name, such as PANTHEON Yetziat, the app published on Google Play (decision).
 - The author works alone on the project.
 
 ## Working with the author (read first)
@@ -75,7 +75,7 @@ Decisions, unless marked:
 - The rules of code, in any language, and whatever else belongs to a single program stay in the project of each program. This includes how a program builds the appearance that the notation asks for.
 - What each program interprets is in its own README.
 - This project decides and delegates, and does not do the work of the others. When something from the code of another project is needed, Claude asks the author to request it from a conversation of that project, which records it in its own documentation, and reads it there.
-- The programs of the system are listed in `.github/README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Avatar Builder, which is not on GitHub (fact).
+- The programs of the system are listed in `README.md`, under Current state. The public repositories are read from GitHub through git, never through a web page, which may be outdated. The others are read only when the author gives access to them: [PANTHEONServer](https://github.com/expn-pi/PANTHEONServer) and [PANTHEONClient](https://github.com/expn-pi/PANTHEONClient), private for now, and the project of PANTHEON Yetziat, which is not on GitHub (fact).
 - When a subject of the system is written or changed here, Claude checks the documentation of the projects that deal with that subject, and only of those. It looks for what is left over there, because it is already written here, and for what disagrees with this repository.
 - Nothing counts as left over until the text here is on `main`. Before that, removing it from the other project would lose it.
 - Claude does not change the other projects. What the system asks of a program goes in `Translators/<program>/Docs/Pending.md`, which the conversations of that project read from GitHub. They evaluate each item and carry it out by their own rules.
@@ -87,10 +87,10 @@ Decisions, unless marked:
 ## The texts
 
 Decisions, unless marked:
-- The privacy policy of PANTHEON Avatar Builder is `Translators/AvatarBuilder/Privacy.md`. Google Play will link to it, at `https://github.com/expn-pi/PANTHEON/blob/main/Translators/AvatarBuilder/Privacy.md`. So the repository, the `main` branch and that file are never renamed, moved or taken offline.
-- For now, Google Play still links to the root `README.md` (fact). That file is a temporary copy of the policy, with the same text, and stays online until Google Play uses the new address.
+- The privacy policy of PANTHEON Yetziat is `Translators/Yetziat/Privacy.md`. Google Play will link to it, at `https://github.com/expn-pi/PANTHEON/blob/main/Translators/Yetziat/Privacy.md`. So the repository, the `main` branch and that file are never renamed, moved or taken offline.
+- For now, Google Play still links to `Translators/AvatarBuilder/Privacy.md` (fact). That file is a temporary copy of the policy, with the same text, and stays online until Google Play uses the new address.
 - The text of the policy, and how Google Play presents it, are handled in the app's project, where the code can confirm them. When the author brings a new version, it is published here through a pull request.
-- The presentation, in `.github/README.md`, is about the idea of the system, and not about what each app already does. The apps appear only as examples, with no comparison with other avatar generators.
+- The presentation, in `README.md`, is about the idea of the system, and not about what each app already does. The apps appear only as examples, with no comparison with other avatar generators.
 - The idea is told in detail and in good prose, with no advertising and nothing untrue. What is still in development is not presented as ready.
 - The texts always say gender, never sex. They make clear that it varies continuously, from feminine to masculine, and that every new character starts as neutral.
 - What the texts say about real people, such as measurements and studies, has a source. The data, the link and the date when it was checked go in `Docs/HumanData.md`.
@@ -111,13 +111,13 @@ Decisions:
 
 | File | Content |
 |---|---|
-| `.github/README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
-| `README.md` | A temporary copy of the privacy policy of PANTHEON Avatar Builder |
+| `README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
 | `Docs/HumanData.md` | Data about real people that helped to define the notation, with the sources and the dates |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
-| `Translators/AvatarBuilder/Privacy.md` | The privacy policy of PANTHEON Avatar Builder |
-| `Translators/AvatarBuilder/Docs/Pending.md` | What the system asks of PANTHEON Avatar Builder |
+| `Translators/Yetziat/Privacy.md` | The privacy policy of PANTHEON Yetziat |
+| `Translators/Yetziat/Docs/Pending.md` | What the system asks of PANTHEON Yetziat |
+| `Translators/AvatarBuilder/Privacy.md` | A temporary copy of the privacy policy of PANTHEON Yetziat |
 | `Translators/ZepTepi/Docs/Pending.md` | What the system asks of PANTHEON Zep Tepi |
 
 ## Maintaining this file

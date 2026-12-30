@@ -6,7 +6,7 @@ Updated on 2026-12-30. These 13 subjects are what the documentation of this repo
 
 ### 1. The presentation
 
-- It exists, in `.github/README.md` (fact).
+- It exists, in `README.md` (fact).
 - The images come at the end, when the texts are ready (decision). A comment in the text marks the place of the GIF.
 - To decide: whether it links to related projects, such as ProcessMeshSubdivisionsAndBlendshapes, which is not part of the system, but already links to it.
 
@@ -17,18 +17,18 @@ Updated on 2026-12-30. These 13 subjects are what the documentation of this repo
 
 ### 3. Privacy policy and terms of use
 
-- Only the policy of PANTHEON Avatar Builder exists, in `Translators/AvatarBuilder/Privacy.md` (fact). Each new app will need its own, and the accounts will need terms of use.
-- The root `README.md` is a temporary copy of that policy, because Google Play still links to it (fact). When the author says that Google Play uses the new address, the presentation moves from `.github/README.md` to the root `README.md`, in the place of the copy. It keeps its link to the policy, for whoever still opens the old address (decision).
-- With that move, the links to the presentation and what `CLAUDE.md` says about these files are updated (decision).
+- Only the policy of PANTHEON Yetziat exists, in `Translators/Yetziat/Privacy.md` (fact). Each new app will need its own, and the accounts will need terms of use.
+- `Translators/AvatarBuilder/Privacy.md` is a temporary copy of that policy, because Google Play still links to it (fact). When the author says that Google Play uses the new address, the copy is deleted, and the old folder with it (decision).
+- With that change, what `CLAUDE.md` says about these files is updated (decision).
 
 ## The notation
 
 ### 4. The specification
 
 - It has begun, in `Docs/Notation.md` (fact). It has the rules for the file, what the values mean, the parts of a trait, the average, the asymmetry and the names. It also has the colors of the body, which the programs can already use, without waiting for the list of the traits (decision).
-- **First, the list of the traits.** It will be made from the traits that already exist in PANTHEON Avatar Builder and in PANTHEON Zep Tepi, and from an analysis of the current notation of PANTHEON Avatar Builder (decision). Each project lists its own traits, and they are joined here (decision). PANTHEON Zep Tepi can only adopt the notation when this list is ready (fact).
+- **First, the list of the traits.** It will be made from the traits that already exist in PANTHEON Yetziat and in PANTHEON Zep Tepi, and from an analysis of the current notation of PANTHEON Yetziat (decision). Each project lists its own traits, and they are joined here (decision). PANTHEON Zep Tepi can only adopt the notation when this list is ready (fact).
 - **The tree of the body parts and their weights.** They must be good from the beginning, because changing them later changes characters that already exist (decision).
-- **`Curlyness` becomes `Curliness`** (decision). PANTHEON Avatar Builder was already asked to write only the new name and to keep reading the old one, which is in files that already exist (fact).
+- **`Curlyness` becomes `Curliness`** (decision). PANTHEON Yetziat was already asked to write only the new name and to keep reading the old one, which is in files that already exist (fact).
 - **Asymmetry at more than one level.** To decide: how `Asymmetry` works when a part and the larger one that contains it both have it.
 - **Height by part** (hypothesis): `Height` is always the total, and each part has a `Length`, which is its proportion. It needs tests in a program before it becomes a rule.
 - **A format of its own** (hypothesis): the notation starts with JSON (decision). In the medium term, a simpler format could replace it, without quotes in the names and in the values, as long as it still reads the JSON files. JSON5 and Hjson already do something similar.
