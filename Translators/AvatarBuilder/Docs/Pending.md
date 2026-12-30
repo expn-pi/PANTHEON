@@ -1,4 +1,4 @@
-# Pending items for PANTHEON Avatar Builder
+# Pending items for PANTHEON Yetziat
 
 What the PANTHEON system asks of this program. The project of the program evaluates each item before changing anything, and carries it out by its own rules. The reasons are in the [notation](/Docs/Notation.md), or in the item itself.
 

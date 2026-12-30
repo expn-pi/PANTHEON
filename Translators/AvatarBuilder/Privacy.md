@@ -3,7 +3,7 @@
 Last updated: December 28, 2026
 
 ## 1. About the Application
-PANTHEON Avatar Builder, by ARM-I, was designed to allow users to create and customize 3D characters. It is intended for users aged 13 and older and does not include sensitive content, advertisements, or paid features.
+PANTHEON Yetziat, by ARM-I, was designed to allow users to create and customize 3D characters. It is intended for users aged 13 and older and does not include sensitive content, advertisements, or paid features.
 
 ## 2. Data Collection
 We do not ask for your name, email or any account. The characters and images you create stay on your device, unless you choose to share them.

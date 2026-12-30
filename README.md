@@ -6,7 +6,7 @@ PANTHEON is a system for creating and customizing avatars and humanoid character
 
 <!-- Image: avatar customization (GIF), to be added at the end. -->
 
-This repository presents the system and holds public information that other software can reference, such as the current [privacy policy](/Translators/AvatarBuilder/Privacy.md) of [PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon) on Google Play.
+This repository presents the system and holds public information that other software can reference, such as the current [privacy policy](/Translators/Yetziat/Privacy.md) of [PANTHEON Yetziat](https://play.google.com/store/apps/details?id=com.arm_i.pantheon) on Google Play.
 
 ## The notation
 
@@ -28,7 +28,7 @@ In PANTHEON, every physical trait of a character is a value on a continuous scal
 
 The goal is to represent real human diversity, including both the extremes and some less common traits that can be essential to portray a character properly. Among many other traits, characters can be extremely short or tall, very thin or very heavy, with hair ranging from straight to very curly and skin ranging from the lightest to the darkest. Gender also varies continuously from feminine to masculine, and every new character starts in the middle of this scale, as neutral. This suits androgynous or genderless characters too, such as the angels and elves of fantasy literature.
 
-In PANTHEON Avatar Builder, this is done by combining several techniques, such as blend shapes, bone transformations and texture interpolation. New transformation techniques are added whenever they prove better suited to new customizations that can represent the wide diversity of human beings.
+In PANTHEON Yetziat, this is done by combining several techniques, such as blend shapes, bone transformations and texture interpolation. New transformation techniques are added whenever they prove better suited to new customizations that can represent the wide diversity of human beings.
 
 ## Origin
 
@@ -37,7 +37,7 @@ PANTHEON's principle goes back to 2004, when its author presented, as his underg
 ## Current state
 
 - **[PANTHEON Zep Tepi](https://github.com/expn-pi/PANTHEONZepTepi)**: the first translator of the PANTHEON system, created in 2004. It is an open source program where 2D characters are created, and it is being updated to the latest changes in the notation.
-- **[PANTHEON Avatar Builder](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is an app where 3D characters are created, and it can already be downloaded for Android on Google Play.
+- **[PANTHEON Yetziat](https://play.google.com/store/apps/details?id=com.arm_i.pantheon)**: the first translator available to the public, free of charge. It is an app where 3D characters are created, and it can already be downloaded for Android on Google Play.
 - **PANTHEON server**: the first hub, online and in development.
 - **PANTHEON client**: a Unity package that will connect apps made with Unity to the hub. It is also in development.
 
@@ -46,6 +46,6 @@ The repositories of the server and the client will be linked here as soon as the
 ## What's next
 
 - **Remaking PANTHEON Zep Tepi to run in web browsers**, so that anyone can try a PANTHEON translator without installing anything.
-- **Connecting PANTHEON Avatar Builder to the hub**, so that people can keep their characters online and take them to other apps.
-- **PANTHEON Moai**, a new app with a stylized look, very different from PANTHEON Avatar Builder's. It will read the same descriptions, showing how the same character adapts to the art direction of each app.
+- **Connecting PANTHEON Yetziat to the hub**, so that people can keep their characters online and take them to other apps.
+- **PANTHEON Moai**, a new app with a stylized look, very different from PANTHEON Yetziat's. It will read the same descriptions, showing how the same character adapts to the art direction of each app.
 - **Publishing the notation's specification**, so that anyone can write their own translators.
