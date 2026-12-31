@@ -56,6 +56,34 @@ Two things do not seem to explain the color:
 - **The number of pigment cells.** It is similar in blue, hazel and brown eyes: what changes is how much melanin each cell has. Confidence: medium, because the only evidence is the count of the cells under the microscope ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014)).
 - **The layer at the back of the iris.** It is very dark in almost everyone, whatever the color of the eyes. Confidence: medium, because the only measurement of its melanin that was found is of brown eyes ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Li et al., preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf)).
 
+### The amount of melanin
+
+In the cells at the surface of the iris, the melanin is in grains, which were counted and measured with an electron microscope. Each value is from a single iris, and the first ones of the dark brown are from a small child. The irises with a condition that changes the pigment were left out ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), Tables II and III):
+
+| | Blue | Light brown (*tan*) | Brown | Dark brown |
+|---|---|---|---|---|
+| Grains in a thin section of each cell | 7.5 | 56 | not measured | 148.5 and 441 |
+| Mean diameter of the grains | 106, 130 and 138 nm | 199, 300 and 265 nm | 287 and 350 nm | 430 and 440 nm |
+| Area of melanin in the same section, compared with the blue iris | 1 | 9 | not measured | 54 and 168 |
+
+[Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) also found that the number of grains changes with the color, but not their size.
+
+In living eyes, the melanin was measured with light, as a signal from 0 to 1, with no unit. The 88 people, in Japan, had brown eyes ([Li et al., preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf), Table 3):
+
+| | Light brown | Medium brown | Dark brown |
+|---|---|---|---|
+| Melanin in the front of the iris | 0.16 ± 0.02 | 0.19 ± 0.03 | 0.26 ± 0.06 |
+| Melanin in the layer at the back | 0.64 ± 0.01 | 0.64 ± 0.02 | 0.64 ± 0.02 |
+| Color in CIELAB (L*, a*, b*) | 25.98, 25.46, 19.52 | 20.48, 22.66, 15.67 | 15.25, 19.30, 12.09 |
+
+These colors come from photographs without a color chart, so they can be compared with each other, but not with those of other studies.
+
+The difference between the darkest and the lightest irises depends on what is measured:
+
+- **168 times**, in the cells of single irises, as in the first table.
+- **About 9 times**, in the averages used by the model of [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf), which are by level of pigmentation (calculated from its Table 2).
+- **40% more**, in brown irises than in all the others, when the whole iris is measured, probably because the layer at the back is always dark ([Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x)).
+
 ## Gender
 
 Sources checked on 2026-12-30.
