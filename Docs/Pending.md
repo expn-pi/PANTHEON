@@ -1,6 +1,6 @@
 # Pending items
 
-Updated on 2026-12-30. These 13 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
+Updated on 2026-12-31. These 13 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
 
 ## For people in general
 
@@ -38,7 +38,9 @@ Updated on 2026-12-30. These 13 subjects are what the documentation of this repo
 
 - What -1, 0 and 1 mean, and how some traits must look with them, is in `Docs/Notation.md` (fact). The data about real people behind those rules is in `Docs/HumanData.md`, with the sources (fact).
 - **Example characters for `Muscles`**, like those that `Fat` already has (decision). The author wants to check each one.
-- **New data for the colors of the body.** The colors of the eyes do not come from measurements of real people (fact), so they will be researched again. The data of the skin and of the hair will also be redone, to be complete (decision). Everything goes in `Docs/HumanData.md`, and then the tables of the notation are revised, still with room for the style of each program (decision). PANTHEON Zep Tepi is waiting for the colors of the eyes (fact).
+- **New data for the colors of the body.** The data is first only collected, in `Docs/HumanData.md`, by the rules at its beginning. Then, for each color, it is decided how to describe it: with a scale from -1 to 1 or with another kind of information. Only after that are the tables of the notation revised, still with room for the style of each program (decision). The eyes, the hair and the skin do not need the same solution (decision).
+  - **Eyes:** the data was collected (fact). To decide: how to describe them. In the table of the notation, the gray eyes are on the reddish side, and nothing in the data supports this (fact). PANTHEON Zep Tepi is waiting for the new colors (fact).
+  - **Hair, and then the skin:** the data still has to be collected, one color at a time (decision). It must say which factors change the color, how much of each one people have, which color results from it, and how the color is distributed in that part of the body (decision). Only the most common variations and the extremes enter, and not what does not show in the color, such as genetics (decision). The measurements of the skin must include the darkest ones (decision).
 - **What the models represent.** The weight and the percentage of body fat of the models of the programs will be estimated from their volume, from the average density of the tissues and from the difference between similar models (decision). The result feeds the conversion table.
 - **A conversion table** (hypothesis), between the scales and what people use to describe each other: meters, kilograms, body fat percentage. It would also explain the scales to those who make programs.
 - **Alternative notations** (hypothesis): with that table, a character could be described in those measures too. No program can interpret them well yet. To decide: whether they go in the file, which would make every program know them, or whether each program only converts them.
