@@ -9,7 +9,6 @@ What the PANTHEON system asks of this program. The project of the program evalua
 - **Write the version of the notation**, in `Portable Avatar Version`. Files without it are the older ones, and are still read.
 - **Show a value out of the scale as the closest end of it**, without an error, and keep the original value in the file.
 - **Reach the extremes of the notation.** The table of [What the values mean](/Docs/Notation.md#what-the-values-mean) says how -1 and 1 must look, such as the heights of the shortest and of the tallest adult ever recorded. While a trait does not reach them, the README of the program says so.
-- **Use the new address of the privacy policy**, `https://github.com/expn-pi/PANTHEON/blob/main/Translators/Yetziat/Privacy.md`, on Google Play and wherever else the program links to the policy. The old address, `Translators/AvatarBuilder/Privacy.md`, has a temporary copy of the text, which will be deleted as soon as Google Play uses the new one.
 - **Keep what Google Play says in agreement with the policy.** The Data safety section declares the same data that the [policy](/Translators/Yetziat/Privacy.md) describes.
 
 The values by part of the body depend on the tree and the weights, which are still being defined.
