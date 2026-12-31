@@ -87,8 +87,7 @@ Decisions, unless marked:
 ## The texts
 
 Decisions, unless marked:
-- The privacy policy of PANTHEON Yetziat is `Translators/Yetziat/Privacy.md`. Google Play will link to it, at `https://github.com/expn-pi/PANTHEON/blob/main/Translators/Yetziat/Privacy.md`. So the repository, the `main` branch and that file are never renamed, moved or taken offline.
-- For now, Google Play still links to `Translators/AvatarBuilder/Privacy.md` (fact). That file is a temporary copy of the policy, with the same text, and stays online until Google Play uses the new address.
+- The privacy policy of PANTHEON Yetziat is `Translators/Yetziat/Privacy.md`. Google Play links to it, at `https://github.com/expn-pi/PANTHEON/blob/main/Translators/Yetziat/Privacy.md`. So the repository, the `main` branch and that file are never renamed, moved or taken offline.
 - The text of the policy, and how Google Play presents it, are handled in the app's project, where the code can confirm them. When the author brings a new version, it is published here through a pull request.
 - The presentation, in `README.md`, is about the idea of the system, and not about what each app already does. The apps appear only as examples, with no comparison with other avatar generators.
 - The idea is told in detail and in good prose, with no advertising and nothing untrue. What is still in development is not presented as ready.
@@ -117,7 +116,6 @@ Decisions:
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
 | `Translators/Yetziat/Privacy.md` | The privacy policy of PANTHEON Yetziat |
 | `Translators/Yetziat/Docs/Pending.md` | What the system asks of PANTHEON Yetziat |
-| `Translators/AvatarBuilder/Privacy.md` | A temporary copy of the privacy policy of PANTHEON Yetziat |
 | `Translators/ZepTepi/Docs/Pending.md` | What the system asks of PANTHEON Zep Tepi |
 
 ## Maintaining this file

@@ -18,8 +18,6 @@ Updated on 2026-12-30. These 13 subjects are what the documentation of this repo
 ### 3. Privacy policy and terms of use
 
 - Only the policy of PANTHEON Yetziat exists, in `Translators/Yetziat/Privacy.md` (fact). Each new app will need its own, and the accounts will need terms of use.
-- `Translators/AvatarBuilder/Privacy.md` is a temporary copy of that policy, because Google Play still links to it (fact). When the author says that Google Play uses the new address, the copy is deleted, and the old folder with it (decision).
-- With that change, what `CLAUDE.md` says about these files is updated (decision).
 
 ## The notation
 
