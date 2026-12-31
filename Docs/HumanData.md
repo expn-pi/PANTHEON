@@ -151,6 +151,30 @@ In the second study, most eyes are close to blue or to brown, and green and haze
 - **Lipofuscin, or lipochrome**, the yellow pigment that is often mentioned for green, hazel and amber eyes. No proof was found that it colors healthy irises, and the authors of the model did not find any either ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)).
 - **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)), but how much it changes the color is not known.
 
+### The sources
+
+| Source | Published in | What was read |
+|---|---|---|
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text |
+| [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
+| [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
+| [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
+| [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
+| [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
+| [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
+| [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
+| [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |
+| [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf) | Journal of Physical Chemistry B | the main text |
+| [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518) | Experimental Eye Research | only the abstract |
+| [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) | Pigment Cell & Melanoma Research | the main text |
+| [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) | Applied Optics | the main text |
+| [Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x) | Pigment Cell & Melanoma Research | only the abstract |
+| [Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x) | Pigment Cell Research | only the abstract |
+| [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014) | Archives of Ophthalmology | only the abstract |
+| [Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/) | Scientific Reports | the main text |
+
+The tables of Eagle 1988 and of Lam and Baranoski 2006 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
+
 ## Gender
 
 Sources checked on 2026-12-30.
