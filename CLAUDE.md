@@ -112,7 +112,7 @@ Decisions:
 |---|---|
 | `README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
-| `Docs/HumanData.md` | Data about real people that helped to define the notation, with the sources and the dates |
+| `Docs/HumanData.md` | Data about real people, already used in the notation or still to be used, with the rules to collect it, the sources and the dates |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
 | `Translators/Yetziat/Privacy.md` | The privacy policy of PANTHEON Yetziat |
 | `Translators/Yetziat/Docs/Pending.md` | What the system asks of PANTHEON Yetziat |

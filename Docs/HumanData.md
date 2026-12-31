@@ -1,6 +1,17 @@
 # Data about real people
 
-This document keeps data about real people that helped to define the [notation](Notation.md), with their sources. It only explains where some of the numbers come from: the rules are in the notation.
+This document keeps data about real people, with their sources. Some of it has already helped to define the [notation](Notation.md), and the rest is still to be used. It only has data: the rules are in the notation.
+
+## How the data is collected
+
+The sections on height, hair and gender do not follow all of these rules yet.
+
+- **Every value comes from a source that was read.** When only the abstract was read, or when the value comes from another paper that mentions it, the text says so.
+- **The values stay as they were published**, in the original unit, without being adapted to the scales of the notation.
+- **The text says how each value was obtained**: measured, calculated by a model, or judged by eye.
+- **When the studies disagree, all the results are shown**, with what may explain the difference.
+- **Each conclusion has a level of confidence**: high, when studies with different methods agree; medium, when there is only one kind of evidence; low, when the studies disagree.
+- **General sites, such as Wikipedia, only help to find the studies.** When one of them is the only source of a value, the text says so.
 
 ## Height
 
@@ -26,6 +37,143 @@ Sources checked on 2026-12-30.
 | The most common color alone | black | [Wikipedia](https://en.wikipedia.org/wiki/Black_hair) |
 
 The first two sources count black together with brown. Only Wikipedia, which is a weaker source, puts black alone in the first place.
+
+## Eyes
+
+Sources checked on 2026-12-31. The list at the end of this section says what was read of each one.
+
+The color of the eyes is the color of the iris. What changes from one person to another is the melanin in the front of the iris, which has a thin layer at the surface and a thicker tissue behind it. This tissue also scatters the light. When there is little melanin, the scattered light makes the eye look blue, although there is no blue pigment ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). The sources accept this explanation, but none of those that were read measured it in a human iris.
+
+| What changes | How it changes the color | Confidence | Sources |
+|---|---|---|---|
+| **The amount of melanin** | From blue, with very little, to dark brown, with a lot | High | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518), [Li et al. 2026](https://doi.org/10.1177/11206721251407025) |
+| **The depth of the melanin** | With the same amount, the iris is brown if most of it is at the surface, and dark gray if most of it is deeper | Medium: only a model shows it | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) |
+| **The ring around the pupil** | Many green and hazel eyes have a ring with more pigment, so what looks like one color from afar is often two | Medium: only judged by eye | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x), [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) |
+| **The type of melanin** | Green eyes are linked to pheomelanin, which is yellow to red. For the other colors, the studies disagree | Low | [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518), [Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x), [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) |
+
+Two things do not seem to explain the color:
+
+- **The number of pigment cells.** It is similar in blue, hazel and brown eyes: what changes is how much melanin each cell has. Confidence: medium, because the only evidence is the count of the cells under the microscope ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014)).
+- **The layer at the back of the iris.** It is very dark in almost everyone, whatever the color of the eyes. Confidence: medium, because the only measurement of its melanin that was found is of brown eyes ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Li et al., preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf)).
+
+### The amount of melanin
+
+In the cells at the surface of the iris, the melanin is in grains, which were counted and measured with an electron microscope. Each value is from a single iris, and the first ones of the dark brown are from a small child. The irises with a condition that changes the pigment were left out ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), Tables II and III):
+
+| | Blue | Light brown (*tan*) | Brown | Dark brown |
+|---|---|---|---|---|
+| Grains in a thin section of each cell | 7.5 | 56 | not measured | 148.5 and 441 |
+| Mean diameter of the grains | 106, 130 and 138 nm | 199, 300 and 265 nm | 287 and 350 nm | 430 and 440 nm |
+| Area of melanin in the same section, compared with the blue iris | 1 | 9 | not measured | 54 and 168 |
+
+[Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) also found that the number of grains changes with the color, but not their size.
+
+In living eyes, the melanin was measured with light, as a signal from 0 to 1, with no unit. The 88 people, in Japan, had brown eyes ([Li et al., preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf), Table 3):
+
+| | Light brown | Medium brown | Dark brown |
+|---|---|---|---|
+| Melanin in the front of the iris | 0.16 ± 0.02 | 0.19 ± 0.03 | 0.26 ± 0.06 |
+| Melanin in the layer at the back | 0.64 ± 0.01 | 0.64 ± 0.02 | 0.64 ± 0.02 |
+| Color in CIELAB (L*, a*, b*) | 25.98, 25.46, 19.52 | 20.48, 22.66, 15.67 | 15.25, 19.30, 12.09 |
+
+These colors come from photographs without a color chart, so they can be compared with each other, but not with those of other studies.
+
+The difference between the darkest and the lightest irises depends on what is measured:
+
+- **168 times**, in the cells of single irises, as in the first table.
+- **About 9 times**, in the averages used by the model of [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf), which are by level of pigmentation (calculated from its Table 2).
+- **40% more**, in brown irises than in all the others, when the whole iris is measured, probably because the layer at the back is always dark ([Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x)).
+
+### The depth of the melanin
+
+No measurement of the depth by eye color was found. These values are from a model, which calculates how the light is absorbed and scattered inside the iris ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)). Its images show what happens to the color when only the melanin changes: the thickness of the layers and the collagen are always the same. The colors were judged by eye, in its Figure 9, and the amounts go from the highest to the lowest of the table in [The type of melanin](#the-type-of-melanin):
+
+| Part of the melanin that is at the surface | Colors, from the most melanin to the least |
+|---|---|
+| 20% | dark gray, dark gray, dark gray, blue, blue |
+| 50% | brown, brown, brown, gray, blue |
+| 80% | dark brown, brown, brown, gray, blue |
+
+None of the images is green.
+
+The light reflected by the model was compared with the light measured in three real irises. It stayed almost entirely inside the measured range in the two lighter ones, and slightly outside it in the darkest one.
+
+### The ring around the pupil
+
+All of these values were judged by eye:
+
+| Data | Value | Source |
+|---|---|---|
+| Green or hazel eyes with the ring, among adolescent twins | 73.5% | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) |
+| Green or hazel eyes with the ring, in a study with 2,693 people in Australia | 91% | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) |
+| People with the ring, among 1,303 patients of an eye doctor in Spain, with eyes of any color | 31.2% | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) |
+
+The first two are from the same group of researchers, and do not say how many green and hazel eyes there were. For them, many of these eyes may be blue with a brown ring. The first one also says that many rings were faint or incomplete, and hard to classify.
+
+### The type of melanin
+
+In the iris without the layer at the back, the melanin of green eyes was of the pheomelanin type, and that of eyes between green and blue was mostly eumelanin. Brown eyes did not fit in either of the two, and probably have a mix. Blue eyes always had very little melanin ([Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518)).
+
+For the model of [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf), averages by level of pigmentation were calculated from those measurements (Table 2). The last row was calculated here:
+
+| | High | Moderate | Low |
+|---|---|---|---|
+| Eumelanin | 1.008 mg/ml | 0.8138 mg/ml | 0.1201 mg/ml |
+| Pheomelanin | 0.2674 mg/ml | 0.2054 mg/ml | 0.0194 mg/ml |
+| Eumelanin for each part of pheomelanin | 3.8 | 4.0 | 6.2 |
+
+Other studies found different proportions:
+
+- In cells grown in the laboratory, there were 14.8 parts of eumelanin for each part of pheomelanin in those of dark brown eyes, and 1.3 in those of blue-green eyes ([Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x), as mentioned by [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf)).
+- In whole irises, pheomelanin was only a few percent of the melanin ([Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x)).
+
+So it is not known whether lighter eyes have proportionally more or less pheomelanin. Two things may explain the difference: the cells make more pheomelanin while they grow in the laboratory, and the whole iris includes the layer at the back, which has almost only eumelanin ([Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518)).
+
+In photographs of 3,087 people in Europe, the parts of the iris with the color of each type were also separated. The area of one has almost no relation with the area of the other (r = -0.06), but they were separated by color, and not by chemistry ([Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/)).
+
+### The measured colors
+
+| Data | Value | Source |
+|---|---|---|
+| Color of 106 brown, blue and green irises, measured in Spain with a calibrated camera and controlled light, in CIELAB: average, and minimum to maximum | L* 27.57 (10.88 to 47.64), a* 6.33 (-6.43 to 23.65), b* 14.97 (-5.47 to 29.76) | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) |
+| How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
+| Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
+| How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
+
+In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
+
+### What is still not known
+
+- **The weight of the melanin in each eye color.** The studies that measured it are not free, and only their abstracts were read.
+- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light.
+- **Gray and amber eyes.** Gray is often explained by more collagen in the tissue, but without data ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). In the model above, it appears without any change in the collagen. Nothing was found about what makes eyes amber.
+- **How much the scattering of light changes from one person to another.** No measurement in human irises was found.
+- **Lipofuscin, or lipochrome**, the yellow pigment that is often mentioned for green, hazel and amber eyes. No proof was found that it colors healthy irises, and the authors of the model did not find any either ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)).
+- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)), but how much it changes the color is not known.
+
+### The sources
+
+| Source | Published in | What was read |
+|---|---|---|
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text |
+| [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
+| [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
+| [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
+| [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
+| [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
+| [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
+| [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
+| [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |
+| [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf) | Journal of Physical Chemistry B | the main text |
+| [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518) | Experimental Eye Research | only the abstract |
+| [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) | Pigment Cell & Melanoma Research | the main text |
+| [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) | Applied Optics | the main text |
+| [Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x) | Pigment Cell & Melanoma Research | only the abstract |
+| [Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x) | Pigment Cell Research | only the abstract |
+| [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014) | Archives of Ophthalmology | only the abstract |
+| [Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/) | Scientific Reports | the main text |
+
+The tables of Eagle 1988 and of Lam and Baranoski 2006 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
 
 ## Gender
 
