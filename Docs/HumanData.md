@@ -84,6 +84,32 @@ The difference between the darkest and the lightest irises depends on what is me
 - **About 9 times**, in the averages used by the model of [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf), which are by level of pigmentation (calculated from its Table 2).
 - **40% more**, in brown irises than in all the others, when the whole iris is measured, probably because the layer at the back is always dark ([Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x)).
 
+### The depth of the melanin
+
+No measurement of the depth by eye color was found. These values are from a model, which calculates how the light is absorbed and scattered inside the iris ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)). Its images show what happens to the color when only the melanin changes: the thickness of the layers and the collagen are always the same. The colors were judged by eye, in its Figure 9, and the amounts go from the highest to the lowest of the table in [The type of melanin](#the-type-of-melanin):
+
+| Part of the melanin that is at the surface | Colors, from the most melanin to the least |
+|---|---|
+| 20% | dark gray, dark gray, dark gray, blue, blue |
+| 50% | brown, brown, brown, gray, blue |
+| 80% | dark brown, brown, brown, gray, blue |
+
+None of the images is green.
+
+The light reflected by the model was compared with the light measured in three real irises. It stayed almost entirely inside the measured range in the two lighter ones, and slightly outside it in the darkest one.
+
+### The ring around the pupil
+
+All of these values were judged by eye:
+
+| Data | Value | Source |
+|---|---|---|
+| Green or hazel eyes with the ring, among adolescent twins | 73.5% | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) |
+| Green or hazel eyes with the ring, in a study with 2,693 people in Australia | 91% | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) |
+| People with the ring, among 1,303 patients of an eye doctor in Spain, with eyes of any color | 31.2% | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) |
+
+The first two are from the same group of researchers, and do not say how many green and hazel eyes there were. For them, many of these eyes may be blue with a brown ring. The first one also says that many rings were faint or incomplete, and hard to classify.
+
 ## Gender
 
 Sources checked on 2026-12-30.
