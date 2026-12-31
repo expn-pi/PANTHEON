@@ -131,6 +131,26 @@ So it is not known whether lighter eyes have proportionally more or less pheomel
 
 In photographs of 3,087 people in Europe, the parts of the iris with the color of each type were also separated. The area of one has almost no relation with the area of the other (r = -0.06), but they were separated by color, and not by chemistry ([Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/)).
 
+### The measured colors
+
+| Data | Value | Source |
+|---|---|---|
+| Color of 106 brown, blue and green irises, measured in Spain with a calibrated camera and controlled light, in CIELAB: average, and minimum to maximum | L* 27.57 (10.88 to 47.64), a* 6.33 (-6.43 to 23.65), b* 14.97 (-5.47 to 29.76) | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) |
+| How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
+| Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
+| How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
+
+In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
+
+### What is still not known
+
+- **The weight of the melanin in each eye color.** The studies that measured it are not free, and only their abstracts were read.
+- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light.
+- **Gray and amber eyes.** Gray is often explained by more collagen in the tissue, but without data ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). In the model above, it appears without any change in the collagen. Nothing was found about what makes eyes amber.
+- **How much the scattering of light changes from one person to another.** No measurement in human irises was found.
+- **Lipofuscin, or lipochrome**, the yellow pigment that is often mentioned for green, hazel and amber eyes. No proof was found that it colors healthy irises, and the authors of the model did not find any either ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)).
+- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)), but how much it changes the color is not known.
+
 ## Gender
 
 Sources checked on 2026-12-30.
