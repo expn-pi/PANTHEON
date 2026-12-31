@@ -110,6 +110,27 @@ All of these values were judged by eye:
 
 The first two are from the same group of researchers, and do not say how many green and hazel eyes there were. For them, many of these eyes may be blue with a brown ring. The first one also says that many rings were faint or incomplete, and hard to classify.
 
+### The type of melanin
+
+In the iris without the layer at the back, the melanin of green eyes was of the pheomelanin type, and that of eyes between green and blue was mostly eumelanin. Brown eyes did not fit in either of the two, and probably have a mix. Blue eyes always had very little melanin ([Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518)).
+
+For the model of [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf), averages by level of pigmentation were calculated from those measurements (Table 2). The last row was calculated here:
+
+| | High | Moderate | Low |
+|---|---|---|---|
+| Eumelanin | 1.008 mg/ml | 0.8138 mg/ml | 0.1201 mg/ml |
+| Pheomelanin | 0.2674 mg/ml | 0.2054 mg/ml | 0.0194 mg/ml |
+| Eumelanin for each part of pheomelanin | 3.8 | 4.0 | 6.2 |
+
+Other studies found different proportions:
+
+- In cells grown in the laboratory, there were 14.8 parts of eumelanin for each part of pheomelanin in those of dark brown eyes, and 1.3 in those of blue-green eyes ([Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x), as mentioned by [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf)).
+- In whole irises, pheomelanin was only a few percent of the melanin ([Wielgus and Sarna 2005](https://doi.org/10.1111/j.1600-0749.2005.00268.x)).
+
+So it is not known whether lighter eyes have proportionally more or less pheomelanin. Two things may explain the difference: the cells make more pheomelanin while they grow in the laboratory, and the whole iris includes the layer at the back, which has almost only eumelanin ([Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518)).
+
+In photographs of 3,087 people in Europe, the parts of the iris with the color of each type were also separated. The area of one has almost no relation with the area of the other (r = -0.06), but they were separated by color, and not by chemistry ([Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/)).
+
 ## Gender
 
 Sources checked on 2026-12-30.
