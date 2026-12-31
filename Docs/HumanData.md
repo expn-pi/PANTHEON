@@ -1,6 +1,17 @@
 # Data about real people
 
-This document keeps data about real people that helped to define the [notation](Notation.md), with their sources. It only explains where some of the numbers come from: the rules are in the notation.
+This document keeps data about real people, with their sources. Some of it has already helped to define the [notation](Notation.md), and the rest is still to be used. It only has data: the rules are in the notation.
+
+## How the data is collected
+
+The sections on height, hair and gender do not follow all of these rules yet.
+
+- **Every value comes from a source that was read.** When only the abstract was read, or when the value comes from another paper that mentions it, the text says so.
+- **The values stay as they were published**, in the original unit, without being adapted to the scales of the notation.
+- **The text says how each value was obtained**: measured, calculated by a model, or judged by eye.
+- **When the studies disagree, all the results are shown**, with what may explain the difference.
+- **Each conclusion has a level of confidence**: high, when studies with different methods agree; medium, when there is only one kind of evidence; low, when the studies disagree.
+- **General sites, such as Wikipedia, only help to find the studies.** When one of them is the only source of a value, the text says so.
 
 ## Height
 
