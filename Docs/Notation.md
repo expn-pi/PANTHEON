@@ -176,23 +176,24 @@ For example, when `Fat` goes from 0.236 to 0.8, it covers 0.738 of the way that 
 
 ## The colors of the body
 
-The skin, the hair and the eyes have their own colors: `SkinColor`, `HairColor` and `EyeColor`. Each one has the same two traits:
+The skin, the hair and the eyes have their own colors: `SkinColor`, `HairColor` and `EyeColor`. Each one has its own traits:
 
-- `Melanin` is the amount of pigment. It goes from the lightest color, at -1, to the darkest, at 1.
-- `Hue` is the tint of that pigment. It goes from yellowish, at -1, to reddish, at 1.
+- `Melanin`, in all of them, is the amount of pigment. It goes from the least, at -1, to the most, at 1.
+- `Hue`, in the skin and in the hair, is the tint of that pigment. It goes from yellowish, at -1, to reddish, at 1.
+- `Saturation` and `Scattering`, in the eyes, are explained in [Eyes](#eyes).
 
-For example, these eyes are green:
+For example, these eyes are honey-colored:
 
 ```json
 "EyeColor": {
-  "Melanin": { "Value": "-0.5" },
-  "Hue": { "Value": "-1" }
+  "Melanin": { "Value": "-0.25" },
+  "Saturation": { "Value": "1" }
 }
 ```
 
 The tables have the reference colors. For the values between them, the colors are interpolated.
 
-These colors are approximate. Each program can use similar ones, to suit its lighting and its style. Only the meaning of the values has to stay the same: the eyes of the example are green in every program.
+These colors are approximate. Each program can use similar ones, to suit its lighting and its style. Only the meaning of the values has to stay the same: the eyes of the example are honey-colored in every program.
 
 ### Skin
 
