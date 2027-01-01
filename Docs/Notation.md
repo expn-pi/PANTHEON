@@ -215,6 +215,14 @@ These colors are approximate. Each program can use similar ones, to suit its lig
 
 ### Eyes
 
+Three traits describe the color of the iris. With all of them at 0, the eyes are brown.
+
+- `Melanin` is the amount of pigment. From -1 to 1, the eyes go from very light blue to blue, green, hazel, brown, dark brown and almost black.
+- `Saturation` is how vivid the color is. It goes from grayish, at -1, to [about as vivid as real eyes get](HumanData.md#the-measured-colors), at 1.
+- `Scattering` is how much the tissue at the front of the iris scatters the light. At -1, little light comes back from it, and the color is deep, because the back of the iris, dark in almost everyone, shows through. At 1, a lot of light comes back, and the color is pale.
+
+`Melanin` alone already gives the best-known colors, so a simple program can interpret only this trait. The other two make variations of each color: blue eyes, for example, are gray with `Saturation` at -1, and light blue with `Scattering` at 1.
+
 | `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
 |---|---|---|---|
 | -1 | `#5C9A97` (blue-green) | `#5A8CB8` (blue) | `#8D99A4` (gray) |
