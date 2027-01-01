@@ -259,3 +259,14 @@ With `Scattering` at 1:
 | 1 | `#423832` | `#4A3022` (dark brown) | `#5A351C` |
 
 With little pigment, the eyes are blue, and not white like the hair. The rows between -1 and 0 are needed because a direct mix of blue and brown would be gray, instead of green or hazel.
+
+To get a color that is not in the tables, interpolate by each of the three traits, in any order. For example, `Melanin` at -0.6 is 60% of the way from -0.75 to -0.5, so the eyes are blue-green: 40% of the blue and 60% of the green.
+
+The color described is the average of the whole iris. In real eyes, the color [changes from one point to another](HumanData.md#the-ring-around-the-pupil), so a program that shows the face up close can vary the traits inside the iris, as long as the average stays the same. For example:
+
+- a little more `Melanin` around the pupil, for the ring that many green and hazel eyes have;
+- less `Saturation` and more `Scattering` in some of the fibers, which become lighter and grayer than the rest.
+
+For eyes of two different colors, each trait can have an [`Asymmetry`](#the-two-sides). For example, with `Melanin` at -0.375 and its `Asymmetry` at 0.375, the right eye is brown and the left one is blue.
+
+The colors of the tables are estimates, because no study was found with [the average of each eye color](HumanData.md#what-is-still-not-known). They may change when there is better data, but the meaning of the values stays the same.
