@@ -138,7 +138,7 @@ In photographs of 3,087 people in Europe, the parts of the iris with the color o
 | Data | Value | Source |
 |---|---|---|
 | Color of 106 brown, blue and green irises, measured in Spain with a calibrated camera and controlled light, in CIELAB: average, and minimum to maximum | L* 27.57 (10.88 to 47.64), a* 6.33 (-6.43 to 23.65), b* 14.97 (-5.47 to 29.76) | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) |
-| Color of the irises of 205 people with European, South Asian and East Asian ancestry, measured in Canada in photographs checked with a color chart, in CIELAB: minimum to maximum | European: L* 17.63 to 67.08, a* -6.56 to 25.52, b* -14.34 to 37.62. South Asian: L* 10.18 to 44.31, a* -2.86 to 25.42, b* 0.32 to 31.36. East Asian: L* 10.96 to 40.92, a* -2.67 to 24.42 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) |
+| Color of the irises of 205 people with European, South Asian and East Asian ancestry, measured in Canada in photographs checked with a color chart, in CIELAB: minimum to maximum | European: L* 17.63 to 67.08, a* -6.56 to 25.52, b* -14.34 to 37.62. South Asian: L* 10.18 to 44.31, a* -2.86 to 25.42, b* 0.32 to 31.36. East Asian: L* 10.96 to 40.92, a* -2.67 to 24.42, b* 5.73 to 11.12 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) |
 | How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
 | Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 | How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
@@ -153,7 +153,23 @@ The study of Edwards et al. 2012 also says where each color is. In CIELAB, L* is
 | Green | high | negative | close to 0 |
 | Brown | low | positive | positive |
 
-Only a small square in the outer part of each iris was measured, which leaves out the ring around the pupil. In the text that was read, the minus signs were missing. They were put back from this table, and the b* of the East Asian group was left out because it was not clear.
+Only a small square in the outer part of each iris was measured, which leaves out the ring around the pupil.
+
+Two other studies used the same model of camera, and measured a slice of each iris, from the pupil to the edge. These are the averages:
+
+| Origin of the people | People | L* | a* | b* |
+|---|---|---|---|---|
+| East Asia | 116 and 352 | 27.0 and 21.9 | 13.7 and 12.8 | 8.2 and 7.2 |
+| South Asia | 188 and 172 | 29.8 and 25.3 | 13.8 and 13.7 | 8.6 and 7.9 |
+| Europe | 235 and 385 | 43.7 and 37.5 | 3.1 and 1.5 | 4.1 and 1.2 |
+| African Americans | not said | 8.54 | 3.37 | 2.26 |
+| Hispanics in the United States | not said | 18.46 | 6.06 | 6.45 |
+
+The first three are from a study in Canada ([Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6)), and the origin is the one of all the grandparents. The camera was replaced during the study, so each cell has two values, and the photographs of the second camera are darker. The averages were calculated here, from those by country in its Table 3-2. The last two are from a study in the United States ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf)), whose light may not be the same.
+
+The study in Canada also has a chart with the color of each iris of the second camera, which are 909 (Figure 3-1). They form an arc: from blue to light brown, and from there to dark brown. L* goes from 14.24 to 53.00, a* from -7.73 to 21.60 and b* from -18.48 to 22.10.
+
+In the two studies in Canada, L*, a* and b* use the light of a flash (D55) as the reference, and not the one of the screens (D65). To show these colors on a screen, the conversion has to use D55.
 
 ### What is still not known
 
@@ -174,12 +190,14 @@ Only a small square in the outer part of each iris was measured, which leaves ou
 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
 | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) | American Journal of Physical Anthropology | the main text |
+| [Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6) | University of Toronto, doctoral thesis | the parts about color of chapters 2 and 3 |
 | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
 | [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
 | [Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001) | Forensic Science International: Genetics | only the abstract |
 | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
 | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
 | [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |
+| [Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf) | National Institute of Justice, final report of a project | the parts about the iris |
 | [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf) | Journal of Physical Chemistry B | the main text |
 | [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518) | Experimental Eye Research | only the abstract |
 | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) | Pigment Cell & Melanoma Research | the main text |
