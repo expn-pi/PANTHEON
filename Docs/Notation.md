@@ -218,7 +218,7 @@ These colors are approximate. Each program can use similar ones, to suit its lig
 Three traits describe the color of the iris. With all of them at 0, the eyes are brown, [the most common color in the world](HumanData.md#eyes).
 
 - `Melanin` is the amount of pigment. From -1 to 1, the eyes go from very light blue to blue, green, hazel, brown, dark brown and almost black.
-- `Saturation` is how vivid the color is. It goes from grayish, at -1, to [about as vivid as real eyes get](HumanData.md#the-measured-colors), at 1.
+- `Saturation` is how vivid the color is. It goes from grayish, at -1, to more vivid than [the eyes that were measured](HumanData.md#the-measured-colors), at 1.
 - `Scattering` is how much the tissue at the front of the iris scatters the light. At -1, little light comes back from it, and the color is deep, because the back of the iris, dark in almost everyone, shows through. At 1, a lot of light comes back, and the color is pale.
 
 `Melanin` alone already gives the best-known colors, so a simple program can interpret only this trait. The other two make variations of each color: blue eyes, for example, are gray with `Saturation` at -1, and light blue with `Scattering` at 1.
@@ -269,6 +269,6 @@ The color described is the average of the whole iris. In real eyes, the color [c
 
 For eyes of two different colors, each trait can have an [`Asymmetry`](#the-two-sides). For example, with `Melanin` at -0.375 and its `Asymmetry` at 0.375, the right eye is brown and the left one is blue.
 
-The colors of the tables are estimates, because no study was found with [the average of each eye color](HumanData.md#what-is-still-not-known). They may change when there is better data, but the meaning of the values stays the same.
+The colors of the tables are estimates, because no study was found with [the average of each eye color](HumanData.md#what-is-still-not-known). They were compared with [the irises of 909 people](HumanData.md#the-measured-colors), without counting the light of the photographs. With `Saturation` from -1 to 0, most of them are almost the same as those of real eyes. The extremes reach or pass the limits of what was measured. The colors may change when there is better data, but the meaning of the values stays the same.
 
 [EyeColors.html](EyeColors.html) is an example in JavaScript, which draws an eye from the three traits. To see it, download the file and open it in a browser.
