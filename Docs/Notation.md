@@ -223,11 +223,39 @@ Three traits describe the color of the iris. With all of them at 0, the eyes are
 
 `Melanin` alone already gives the best-known colors, so a simple program can interpret only this trait. The other two make variations of each color: blue eyes, for example, are gray with `Saturation` at -1, and light blue with `Scattering` at 1.
 
-| `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
-|---|---|---|---|
-| -1 | `#5C9A97` (blue-green) | `#5A8CB8` (blue) | `#8D99A4` (gray) |
-| -0.5 | `#6F8B45` (green) | `#8B7B4A` (hazel) | `#8C7566` (grayish brown) |
-| 0 | `#976A1F` (amber) | `#6E4524` (brown) | `#7A3A22` (reddish brown) |
-| 1 | `#2B1E0E` (almost black) | `#22130B` (almost black) | `#28100B` (almost black) |
+The effect of each trait depends on the others, so each combination has its own reference color. For example, with `Saturation` at 1, brown eyes become amber, and those with almost no pigment become lilac.
 
-With very little pigment, the eyes are blue, and not white like the hair. The row at -0.5 is needed because a direct mix of blue and brown would be gray, instead of green or hazel.
+With `Scattering` at -1:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#8A8B92` | `#7E8395` | `#A98187` (almost pink) |
+| -0.75 | `#5C6165` (dark gray) | `#566570` (dark blue) | `#3B5676` |
+| -0.5 | `#525952` | `#555C4C` (dark green) | `#4E5835` |
+| -0.25 | `#4C473C` | `#53462E` | `#795925` |
+| 0 | `#453733` | `#50231A` (reddish brown) | `#692E1D` |
+| 1 | `#120E0D` | `#140B07` (almost black) | `#1B0D07` |
+
+With `Scattering` at 0:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#B2B7B9` | `#A7B9C2` (very light blue) | `#9891B4` (lilac) |
+| -0.75 | `#898C8D` (gray) | `#798B96` (blue) | `#597CA0` (vivid blue) |
+| -0.5 | `#7B807B` | `#788271` (green) | `#6F7C50` (vivid green) |
+| -0.25 | `#726B5E` | `#776443` (hazel) | `#A78142` (honey) |
+| 0 | `#62534A` | `#6E4128` (brown) | `#926029` (amber) |
+| 1 | `#1E1917` | `#22130B` (almost black) | `#2E1A0B` |
+
+With `Scattering` at 1:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#C8CDD0` | `#BECBD2` | `#B9B4CC` |
+| -0.75 | `#B0B4B5` (light gray) | `#A4B6C0` (light blue) | `#89ADCC` |
+| -0.5 | `#A2A7A0` | `#A1A895` (light green) | `#9AA776` |
+| -0.25 | `#9A9382` | `#A28E66` | `#C4A460` (yellowish) |
+| 0 | `#8A7A6D` | `#94623E` (light brown) | `#B98144` |
+| 1 | `#423832` | `#4A3022` (dark brown) | `#5A351C` |
+
+With little pigment, the eyes are blue, and not white like the hair. The rows between -1 and 0 are needed because a direct mix of blue and brown would be gray, instead of green or hazel.
