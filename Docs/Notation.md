@@ -270,3 +270,5 @@ The color described is the average of the whole iris. In real eyes, the color [c
 For eyes of two different colors, each trait can have an [`Asymmetry`](#the-two-sides). For example, with `Melanin` at -0.375 and its `Asymmetry` at 0.375, the right eye is brown and the left one is blue.
 
 The colors of the tables are estimates, because no study was found with [the average of each eye color](HumanData.md#what-is-still-not-known). They may change when there is better data, but the meaning of the values stays the same.
+
+[EyeColors.html](EyeColors.html) is an example in JavaScript, which draws an eye from the three traits. To see it, download the file and open it in a browser.

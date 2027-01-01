@@ -138,11 +138,22 @@ In photographs of 3,087 people in Europe, the parts of the iris with the color o
 | Data | Value | Source |
 |---|---|---|
 | Color of 106 brown, blue and green irises, measured in Spain with a calibrated camera and controlled light, in CIELAB: average, and minimum to maximum | L* 27.57 (10.88 to 47.64), a* 6.33 (-6.43 to 23.65), b* 14.97 (-5.47 to 29.76) | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) |
+| Color of the irises of 205 people with European, South Asian and East Asian ancestry, measured in Canada in photographs checked with a color chart, in CIELAB: minimum to maximum | European: L* 17.63 to 67.08, a* -6.56 to 25.52, b* -14.34 to 37.62. South Asian: L* 10.18 to 44.31, a* -2.86 to 25.42, b* 0.32 to 31.36. East Asian: L* 10.96 to 40.92, a* -2.67 to 24.42 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) |
 | How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
 | Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 | How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
 
 In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
+
+The study of Edwards et al. 2012 also says where each color is. In CIELAB, L* is how light the color is, a* goes from green (negative) to red (positive), and b* goes from blue (negative) to yellow (positive):
+
+| | L* | a* | b* |
+|---|---|---|---|
+| Blue | very high | negative | negative |
+| Green | high | negative | close to 0 |
+| Brown | low | positive | positive |
+
+Only a small square in the outer part of each iris was measured, which leaves out the ring around the pupil. In the text that was read, the minus signs were missing. They were put back from this table, and the b* of the East Asian group was left out because it was not clear.
 
 ### What is still not known
 
@@ -162,6 +173,7 @@ In the second study, most eyes are close to blue or to brown, and green and haze
 | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
 | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
+| [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) | American Journal of Physical Anthropology | the main text |
 | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
 | [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
 | [Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001) | Forensic Science International: Genetics | only the abstract |
