@@ -40,9 +40,11 @@ The first two sources count black together with brown. Only Wikipedia, which is 
 
 ## Eyes
 
-Sources checked on 2026-12-31. The list at the end of this section says what was read of each one.
+Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
 
-The color of the eyes is the color of the iris. What changes from one person to another is the melanin in the front of the iris, which has a thin layer at the surface and a thicker tissue behind it. This tissue also scatters the light. When there is little melanin, the scattered light makes the eye look blue, although there is no blue pigment ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). The sources accept this explanation, but none of those that were read measured it in a human iris.
+The color of the eyes is the color of the iris. The [American Academy of Ophthalmology](https://www.aao.org/eye-health/tips-prevention/eye-color-unique-as-fingerprint) ranks brown first, with more than half of the world's population. Its page does not say where this number comes from, and a review of the studies found little data outside Europe ([Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001)).
+
+What changes from one person to another is the melanin in the front of the iris, which has a thin layer at the surface and a thicker tissue behind it. This tissue also scatters the light. When there is little melanin, the scattered light makes the eye look blue, although there is no blue pigment ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). The sources accept this explanation, but none of those that were read measured it in a human iris.
 
 | What changes | How it changes the color | Confidence | Sources |
 |---|---|---|---|
@@ -156,11 +158,13 @@ In the second study, most eyes are close to blue or to brown, and green and haze
 | Source | Published in | What was read |
 |---|---|---|
 | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text |
+| [American Academy of Ophthalmology](https://www.aao.org/eye-health/tips-prevention/eye-color-unique-as-fingerprint) | its page for the public | the page |
 | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
 | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
 | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
 | [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
+| [Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001) | Forensic Science International: Genetics | only the abstract |
 | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
 | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
 | [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |

@@ -215,7 +215,7 @@ These colors are approximate. Each program can use similar ones, to suit its lig
 
 ### Eyes
 
-Three traits describe the color of the iris. With all of them at 0, the eyes are brown.
+Three traits describe the color of the iris. With all of them at 0, the eyes are brown, [the most common color in the world](HumanData.md#eyes).
 
 - `Melanin` is the amount of pigment. From -1 to 1, the eyes go from very light blue to blue, green, hazel, brown, dark brown and almost black.
 - `Saturation` is how vivid the color is. It goes from grayish, at -1, to [about as vivid as real eyes get](HumanData.md#the-measured-colors), at 1.
