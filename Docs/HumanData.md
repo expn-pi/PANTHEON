@@ -4,7 +4,7 @@ This document keeps data about real people, with their sources. Some of it has a
 
 ## How the data is collected
 
-The sections on height, hair and gender do not follow all of these rules yet.
+The sections on height and gender do not follow all of these rules yet.
 
 - **Every value comes from a source that was read.** When only the abstract was read, or when the value comes from another paper that mentions it, the text says so.
 - **The values stay as they were published**, in the original unit, without being adapted to the scales of the notation.
@@ -28,15 +28,183 @@ In these averages, a woman has 93% of the height of a man. The two records are o
 
 ## Hair
 
-Sources checked on 2026-12-30.
+Sources checked on 2026-12-30, 2027-01-01 and 2027-01-02. The list at the end of this section says what was read of each one.
+
+The color of the hair comes from the melanin inside each hair. There are two types: eumelanin, from brown to black, and pheomelanin, from yellow to red ([Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/)). The surface of the hair reflects another part of the light, which is the shine. It is not the color of the hair, but some instruments [measure the two together](#the-hair-colors-in-people-and-in-the-industry).
+
+The tint is almost the same in all natural hair. What changes is how light and how saturated the color is, as [the measured colors](#the-measured-hair-colors) show.
+
+| What changes | How it changes the color | Confidence | Sources |
+|---|---|---|---|
+| **The amount of melanin** | From white, with none, to blond, brown and black, with the most | High | [Arnaud and Boré 1981](https://library.scconline.org/v032n03/41), [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) |
+| **The type of melanin** | The more pheomelanin, the redder the hair. Red hair has much more of it than the others | High | [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) |
+| **The white hairs** | Gray hair is mostly a mix of white hairs and hairs with color | High | [Porter and Fouweather 1975](https://library.scconline.org/v026n06/39), [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/), [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) |
+| **The light of the sun** | With time, it makes the hair lighter, and brown hair more than red | Medium: only shown with lamps, in the laboratory | [Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36) |
+
+### The most common hair colors
 
 | Data | Value | Source |
 |---|---|---|
 | People with black or brown hair | more than 90% of the world | [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/traits/haircolor) |
-| The most common colors among 2,057 people from 23 regions, in a study of 2017 | black and dark brown | [International Journal of Cosmetic Science](https://pubmed.ncbi.nlm.nih.gov/27506896/) |
+| People with black or brown hair, among 6,357 from five countries of Latin America | about 80% | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
+| The most common colors among 2,057 people from 23 regions, judged by eye | black and dark brown | [Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/) |
 | The most common color alone | black | [Wikipedia](https://en.wikipedia.org/wiki/Black_hair) |
 
-The first two sources count black together with brown. Only Wikipedia, which is a weaker source, puts black alone in the first place.
+The first three sources count black together with brown. Only Wikipedia, which is a weaker source, puts black alone in the first place.
+
+Most of the variety is in people of European origin. In the others, blond and red hair are rare ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)). Two studies counted the colors in groups of European origin, judged by eye. The percentages were calculated here:
+
+| Place | People | Black | Brown | Blond | Red | White |
+|---|---|---|---|---|---|---|
+| Scotland ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)) | 133 | 17% | 47% | 20% | 15% | not counted |
+| Australia ([Vaughn 2010](https://vuir.vu.edu.au/15540/)) | 196 | 5% | 68% | 19% | 7% | 1% |
+
+### The measured hair colors
+
+The study that describes the colors best measured 26 locks of natural hair, chosen to go from black to white and from ashen blond to bright red. Its instrument separated the shine, so these are the colors of the hair alone ([Den Beste and Moyer 1968](https://library.scconline.org/v019n09/37)). The authors compared them with two older studies, and the three cover about the same range.
+
+Each color has three numbers:
+
+- **The luminosity** is how light the color is. It goes from about 2% to 90%.
+- **The purity** is how saturated it is. It goes from about 10% to nearly 60%.
+- **The dominant wavelength** is the tint. It goes from 581 to 606 nm, which is an orange yellow, and most locks are between 586 and 588 nm.
+
+So the tint is almost always the same, and the other two numbers separate the colors. The more purity, the warmer the hair: the red ones have the most, and the black and the white ones have the least.
+
+| Hair | Luminosity | Purity | Dominant wavelength | On a screen |
+|---|---|---|---|---|
+| Black, the darkest | 1.8% | about 13% | 596 nm | `#2C2220` |
+| Dark brown | 5.1% | 32.5% | 587 nm | `#503C2E` |
+| Dark ashen brown | 6.6% | 33.2% | 587 nm | `#5B4435` |
+| Dark warm brown | 7.3% | 39.8% | 591 nm | `#674434` |
+| Ashen brown | 10.7% | 31% | 588 nm | `#725646` |
+| Warm blond | 23.3% | 38.7% | 586 nm | `#A57C5C` |
+| Ashen blond | 26.8% | 33.1% | 584 nm | `#A98769` |
+| Light blond | 68.2% | 25.1% | 586 nm | `#FCCFB0` |
+| White, the lightest | 90% | about 14% | 588 nm | `#FFEDDB` |
+| Dark red | 8.3% | 49.9% | 590 nm | `#714830` |
+| Light red | 18.8% | about 46% | 587 nm | `#9C6E4C` |
+| The most saturated red | 7.8% | about 59% | 594 nm | `#774028` |
+
+The names are those of the study, except for the extremes. Where it says "about", the purity was read from the position of a point in its Table I. For the most saturated red, its Table V says 46%.
+
+The colors for the screen are approximate. They were calculated here with the illuminant C, because the reference light was not found in the study.
+
+### The hair colors in people and in the industry
+
+In a study in Australia, the color was measured on the heads of 196 people, who were then divided into five groups by the numbers, and not by the name of the color ([Vaughn 2010](https://vuir.vu.edu.au/15540/), Tables 3.2 and 3.5). In CIELAB, L* is how light the color is, from 0 to 100, a* is how red it is, and b* is how yellow. The reference is the light of the screens (D65):
+
+| Group | People | Names given by the researcher | L* | a* | b* |
+|---|---|---|---|---|---|
+| Dark | 86 | 62 dark brown, 16 light brown, 8 black | 30.41 | 1.70 | 1.80 |
+| Medium | 68 | 41 light brown, 15 dark brown, 10 blond, 2 red | 35.46 | 3.22 | 4.82 |
+| Fair | 32 | 29 blond, 3 red | 46.80 | 4.42 | 11.19 |
+| Red | 8 | 8 red | 39.58 | 8.29 | 12.79 |
+| White | 2 | 2 white | 74.62 | 0.26 | 7.57 |
+
+The numbers depend a lot on the instrument:
+
+- The one of this study [adds the shine](https://sensing.konicaminolta.asia/?p=2416), which makes dark hair lighter.
+- In Scotland, with another one, the L* of dark hair went from 16.90 to 29.80 ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)).
+- In a report from the United States, the averages by origin went from 1.32 to 3.52, which is almost black in everyone ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf), Table 4).
+- Photographs are not reliable either: those of the same people of Australia were 31 points lighter than the instrument, on average.
+
+The hair color industry has its own table, made from thousands of samples. It follows the levels written on the boxes of dye, from 1, black, to 10, the lightest blond. Its L, of the Hunter scale, is also how light the color is ([US patent 6,437,863](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6437863), Table VI):
+
+| Level | Color | L |
+|---|---|---|
+| 1 | black | 0 to 14 |
+| 2 and 3 | dark brown | 14 to 19 |
+| 4 | brown | 19 to 22 |
+| 5 | medium brown | 22 to 27 |
+| 6 | medium blond | 27 to 31 |
+| 7 | light blond | 31 to 36 |
+| 8 | lighter blond | 36 to 40 |
+| 9 and 10 | the lightest blond | 40 to 80 |
+
+Each level goes from cool to warm, and very warm hair is called red. Gray hair has its own rows: L from 23 to 27 when it is 40% to 60% gray, and from 27 to 50 when it is 70% to 90%. The patent does not say whether all the samples were natural.
+
+### The pigment of the hair
+
+From black to blond, the color depends mostly on how much melanin there is, and little on its type. This is the conclusion of [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), with 44 people, and other studies agree ([Vaughn 2010](https://vuir.vu.edu.au/15540/), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x), [Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/)):
+
+| Hair | Melanin, in % of the hair | Part of it that is pheomelanin |
+|---|---|---|
+| Black | 2 | about 1% |
+| Brown | 1.1 | about 5% |
+| Blond | 0.06 | about 5% |
+| Red | 0.3 | about 33% |
+| Without pigment | 0 | – |
+
+The amounts are of hair from Japan, Italy, Scandinavia and Ireland, in this order ([Arnaud and Boré 1981](https://library.scconline.org/v032n03/41), Table VII). The parts are averages of the 44 people.
+
+Red hair is the least certain. Another study found about the same amount of the two types in it ([Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x)), and the first column may leave out part of its pheomelanin.
+
+These are the averages by origin, in each milligram of hair ([Lasisi et al. 2016](https://www.amnh.org/content/download/410511/5944743/file/Lasisi%20-%202016%20-%20Quantifying%20variation%20in%20human%20scalp%20hair.pdf), Table 2):
+
+| Origin of the people | People | Melanin |
+|---|---|---|
+| Africa | 18 | 23.21 µg |
+| African Diaspora | 13 | 23.75 µg |
+| Asia | 12 | 20.28 µg |
+| Europe | 17 | 8.07 µg |
+
+10 µg in each milligram are 1%, so the value of Asia is the same as the one of the black hair from Japan.
+
+### The white hairs
+
+Gray hair is mostly a mix of white hairs and hairs with color, although a single hair can also lose its color little by little along its length ([Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/)).
+
+| Data | Value | Source |
+|---|---|---|
+| People from 45 to 65 years old who have gray hair | 74%, with an average of 27% of the hair gray | [Panhard et al. 2012](https://doi.org/10.1111/j.1365-2133.2012.11095.x), with 4,192 people, as told by [CosmeticsDesign-Europe](https://www.cosmeticsdesign-europe.com/Article/2012/10/02/50-shades-of-grey-Not-quite-as-L-Oreal-study-finds-grey-hair-less-common-than-previously-thought) |
+| People with at least half of the hair gray at 50 years old | 6% to 23%, depending on the origin and on the color of the hair | the same |
+| When it usually begins | in the middle of the 30s in people of European origin, at the end of the 30s in those of Asian origin, and in the middle of the 40s in those of African origin | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) |
+| The order on the head | first the temples, then the top, and the nape last | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/), [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) |
+| The other parts | the beard and the body usually later than the head, and the eyebrows and the eyelashes very slowly | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) |
+
+### The differences on the same head
+
+- **From one hair to another.** In a study in England, with 200 people and a scale of nine shades, the hairs of a single person could go through four of them ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/39)).
+- **From the root to the tips.** The pigment can decrease little by little towards the tips ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/43)). The light does this: after 192 hours under a lamp that imitates the sun, with moisture, the L of brown hair went from 21.2 to 28.6, and the one of red hair, from 22.0 to 25.0, in the Hunter scale ([Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36), Table II).
+- **Between the hair and the beard.** A person with brown hair can have a red beard ([Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/)). No measurement of this difference was found, nor of the one between the hair and the eyebrows.
+
+### What is still not known about the hair
+
+- **How light blond hair is.** Its L* is about 47 in the people of Australia, and 59 to 86 in the locks of 1968 (calculated here from the luminosity). The instruments work in different ways, and it is not known which one is closer to what people see.
+- **The measured colors outside Europe.** The measurements that can be used are almost all of people of European origin. The study with 2,057 people from 23 regions also measured the color, but only its abstract was read ([Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/)).
+- **How much pheomelanin red hair has.** It is a third or a half of the melanin, depending on the study.
+- **The color of each mix of the two pigments.** No study was found that measured both pigments and the color in the same hair, from black to blond and red. There are only models, such as the one that [Blender](https://www.blender.org/manual/en/render/shader_nodes/shader/hair_principled.html) uses to calculate the color of the hair from the melanin.
+- **Whether the thickness changes the color.** In the study in Australia, thicker hair was darker ([Vaughn 2010](https://vuir.vu.edu.au/15540/)), but this does not show that one thing causes the other.
+
+### The sources about the hair
+
+| Source | Published in | What was read |
+|---|---|---|
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text and the supplement |
+| [Arnaud and Boré 1981](https://library.scconline.org/v032n03/41) | Journal of the Society of Cosmetic Chemists | the abstract and the page of Table VII |
+| [Blender](https://www.blender.org/manual/en/render/shader_nodes/shader/hair_principled.html) | its manual | the part about the melanin |
+| [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf) | University of Utah, doctoral thesis | the parts about human hair |
+| [CosmeticsDesign-Europe](https://www.cosmeticsdesign-europe.com/Article/2012/10/02/50-shades-of-grey-Not-quite-as-L-Oreal-study-finds-grey-hair-less-common-than-previously-thought) | a news site | the page |
+| [Den Beste and Moyer 1968](https://library.scconline.org/v019n09/37) | Journal of the Society of Cosmetic Chemists | the main text |
+| [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) | Journal of the European Academy of Dermatology and Venereology | only the abstract |
+| [Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/) | International Journal of Molecular Sciences | the main text |
+| [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) | Annals of Dermatology | the main text |
+| [Konica Minolta](https://sensing.konicaminolta.asia/?p=2416) | its page about the instrument of Vaughn 2010 | the description of the instrument |
+| [Lasisi et al. 2016](https://www.amnh.org/content/download/410511/5944743/file/Lasisi%20-%202016%20-%20Quantifying%20variation%20in%20human%20scalp%20hair.pdf) | American Journal of Physical Anthropology | the main text |
+| [Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/) | International Journal of Cosmetic Science | only the abstract |
+| [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/traits/haircolor) | its page for the public | the page |
+| [Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/) | BMC Genetics | the main text |
+| [Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf) | National Institute of Justice, final report of a project | the parts about the hair |
+| [Panhard et al. 2012](https://doi.org/10.1111/j.1365-2133.2012.11095.x) | British Journal of Dermatology | nothing: its values come from the news site above |
+| [Porter and Fouweather 1975](https://library.scconline.org/v026n06/39) | Journal of the Society of Cosmetic Chemists | the parts about the color |
+| [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) | International Journal of Trichology | the main text |
+| [US patent 6,437,863](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6437863) | United States Patent and Trademark Office | Table VI and the text about it |
+| [Vaughn 2010](https://vuir.vu.edu.au/15540/) | Victoria University, doctoral thesis | chapters 3, 4, 5 and 8, without the figures |
+| [Wikipedia](https://en.wikipedia.org/wiki/Black_hair) | a general site | the page |
+| [Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36) | Journal of the Society of Cosmetic Chemists | the parts about the light |
+
+Table I of Den Beste and Moyer 1968 was read on its own page. The other values were copied from the text by an automatic reader, so they should be checked in the source before an important use.
 
 ## Eyes
 
