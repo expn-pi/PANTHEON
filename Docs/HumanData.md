@@ -206,11 +206,12 @@ Little or no melanin is made by about 1 in 17,000 people ([Grønskov et al. 2007
 ### What is still not known
 
 - **The weight of the melanin in each eye color.** The studies that measured it are not free, and only their abstracts were read.
-- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light.
+- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light. The closest one is [the chart of 909 irises](#the-measured-colors), which shows the color of each iris, but not what it is called.
 - **Gray and amber eyes.** Gray is often explained by more collagen in the tissue, but without data ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). In the model above, it appears without any change in the collagen. Nothing was found about what makes eyes amber.
-- **How much the scattering of light changes from one person to another.** No measurement in human irises was found.
+- **How much the scattering of light changes from one person to another.** No measurement in human irises was found, so the [`Scattering`](Notation.md#eyes) of the notation describes a look, and not a measured amount.
 - **Lipofuscin, or lipochrome**, the yellow pigment that is often mentioned for green, hazel and amber eyes. No proof was found that it colors healthy irises, and the authors of the model did not find any either ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)).
-- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)), but how much it changes the color is not known.
+- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)). It can be seen in [the eyes with almost no melanin](#the-eyes-with-almost-no-melanin), but how much it changes the color of the others is not known.
+- **The eyes of Africa.** The only average that was found is of African Americans, and the light of its photographs may not be the same as in the other studies ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf)).
 
 ### The sources
 
@@ -242,7 +243,7 @@ Little or no melanin is made by about 1 in 17,000 people ([Grønskov et al. 2007
 | [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014) | Archives of Ophthalmology | only the abstract |
 | [Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/) | Scientific Reports | the main text |
 
-The tables of Eagle 1988 and of Lam and Baranoski 2006 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
+The tables of Eagle 1988, Lam and Baranoski 2006 and Edwards 2016 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
 
 ## Gender
 
