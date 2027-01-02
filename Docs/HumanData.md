@@ -28,7 +28,18 @@ In these averages, a woman has 93% of the height of a man. The two records are o
 
 ## Hair
 
-Sources checked on 2026-12-30.
+Sources checked on 2026-12-30, 2027-01-01 and 2027-01-02. The list at the end of this section says what was read of each one.
+
+The color of the hair comes from the melanin inside each hair. There are two types: eumelanin, from brown to black, and pheomelanin, from yellow to red ([Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x)). The surface of the hair reflects another part of the light, which is the shine. It is not the color of the hair, but some instruments [measure the two together](#the-measured-hair-colors).
+
+The tint is almost the same in all natural hair. What changes is how light and how saturated the color is, as [the measured colors](#the-measured-hair-colors) show.
+
+| What changes | How it changes the color | Confidence | Sources |
+|---|---|---|---|
+| **The amount of melanin** | From white, with none, to blond, brown and black, with the most | High | [Arnaud and Boré 1981](https://library.scconline.org/v032n03/41), [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) |
+| **The type of melanin** | The more pheomelanin, the redder the hair. Red hair has much more of it than the others | High | [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) |
+| **The white hairs** | Gray hair is mostly a mix of white hairs and hairs with color | High | [Porter and Fouweather 1975](https://library.scconline.org/v026n06/39), [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/), [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) |
+| **The light of the sun** | With time, it makes the hair lighter, and brown hair more than red | Medium: only shown with lamps, in the laboratory | [Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36) |
 
 | Data | Value | Source |
 |---|---|---|
