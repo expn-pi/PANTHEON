@@ -30,7 +30,7 @@ In these averages, a woman has 93% of the height of a man. The two records are o
 
 Sources checked on 2026-12-30, 2027-01-01 and 2027-01-02. The list at the end of this section says what was read of each one.
 
-The color of the hair comes from the melanin inside each hair. There are two types: eumelanin, from brown to black, and pheomelanin, from yellow to red ([Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x)). The surface of the hair reflects another part of the light, which is the shine. It is not the color of the hair, but some instruments [measure the two together](#the-measured-hair-colors).
+The color of the hair comes from the melanin inside each hair. There are two types: eumelanin, from brown to black, and pheomelanin, from yellow to red ([Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/)). The surface of the hair reflects another part of the light, which is the shine. It is not the color of the hair, but some instruments [measure the two together](#the-hair-colors-in-people-and-in-the-industry).
 
 The tint is almost the same in all natural hair. What changes is how light and how saturated the color is, as [the measured colors](#the-measured-hair-colors) show.
 

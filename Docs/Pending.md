@@ -1,6 +1,6 @@
 # Pending items
 
-Updated on 2027-01-01. These 14 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
+Updated on 2027-01-02. These 14 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
 
 ## For people in general
 
@@ -49,7 +49,8 @@ Updated on 2027-01-01. These 14 subjects are what the documentation of this repo
     - The tables have about twice the light of the photographs of its second camera.
     - In that same light, the average brown of East and South Asia is as light as the 0 of the tables, but less orange: `#6D433A`. The 0 was kept (decision).
     - The higher `Saturation` is, the more the green and the hazel go beyond what was measured.
-  - **Hair, and then the skin:** the data still has to be collected, one color at a time (decision). It must say which factors change the color, how much of each one people have, which color results from it, and how the color is distributed in that part of the body (decision). Only the most common variations and the extremes enter, and not what does not show in the color, such as genetics (decision). The measurements of the skin must include the darkest ones (decision).
+  - **Hair:** the data is in `Docs/HumanData.md` (fact). To decide: how to describe the color. Three things seem to be enough (hypothesis): how light it is, how saturated it is, from ashen to red, and how many hairs are white. The notation still has nothing for the white hairs (fact). The best base for the tables seems to be the 26 locks measured in 1968, without the shine, which each program calculates on its own (hypothesis).
+  - **Skin:** the data still has to be collected (decision). It must say which factors change the color, how much of each one people have, which color results from it, and how the color is distributed in that part of the body (decision). Only the most common variations and the extremes enter, and not what does not show in the color, such as genetics (decision). The measurements must include the darkest ones (decision).
 - **What the models represent.** The weight and the percentage of body fat of the models of the programs will be estimated from their volume, from the average density of the tissues and from the difference between similar models (decision). The result feeds the conversion table.
 - **A conversion table** (hypothesis), between the scales and what people use to describe each other: meters, kilograms, body fat percentage. It would also explain the scales to those who make programs.
 - **Alternative notations** (hypothesis): with that table, a character could be described in those measures too. No program can interpret them well yet. To decide: whether they go in the file, which would make every program know them, or whether each program only converts them.
