@@ -151,6 +151,24 @@ These are the averages by origin, in each milligram of hair ([Lasisi et al. 2016
 
 10 µg in each milligram are 1%, so the value of Asia is the same as the one of the black hair from Japan.
 
+### The white hairs
+
+Gray hair is mostly a mix of white hairs and hairs with color, although a single hair can also lose its color little by little along its length ([Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/)).
+
+| Data | Value | Source |
+|---|---|---|
+| People from 45 to 65 years old who have gray hair | 74%, with an average of 27% of the hair gray | [Panhard et al. 2012](https://doi.org/10.1111/j.1365-2133.2012.11095.x), with 4,192 people, as told by [CosmeticsDesign-Europe](https://www.cosmeticsdesign-europe.com/Article/2012/10/02/50-shades-of-grey-Not-quite-as-L-Oreal-study-finds-grey-hair-less-common-than-previously-thought) |
+| People with at least half of the hair gray at 50 years old | 6% to 23%, depending on the origin and on the color of the hair | the same |
+| When it usually begins | in the middle of the 30s in people of European origin, at the end of the 30s in those of Asian origin, and in the middle of the 40s in those of African origin | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) |
+| The order on the head | first the temples, then the top, and the nape last | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/), [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) |
+| The other parts | the beard and the body usually later than the head, and the eyebrows and the eyelashes very slowly | [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) |
+
+### The differences on the same head
+
+- **From one hair to another.** In a study in England, with 200 people and a scale of nine shades, the hairs of a single person could go through four of them ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/39)).
+- **From the root to the tips.** The pigment can decrease little by little towards the tips ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/43)). The light does this: after 192 hours under a lamp that imitates the sun, with moisture, the L of brown hair went from 21.2 to 28.6, and the one of red hair, from 22.0 to 25.0, in the Hunter scale ([Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36), Table II).
+- **Between the hair and the beard.** A person with brown hair can have a red beard ([Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/)). No measurement of this difference was found, nor of the one between the hair and the eyebrows.
+
 ## Eyes
 
 Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
