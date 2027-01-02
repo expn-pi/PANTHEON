@@ -4,7 +4,7 @@ This document keeps data about real people, with their sources. Some of it has a
 
 ## How the data is collected
 
-The sections on height, hair and gender do not follow all of these rules yet.
+The sections on height and gender do not follow all of these rules yet.
 
 - **Every value comes from a source that was read.** When only the abstract was read, or when the value comes from another paper that mentions it, the text says so.
 - **The values stay as they were published**, in the original unit, without being adapted to the scales of the notation.
@@ -168,6 +168,43 @@ Gray hair is mostly a mix of white hairs and hairs with color, although a single
 - **From one hair to another.** In a study in England, with 200 people and a scale of nine shades, the hairs of a single person could go through four of them ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/39)).
 - **From the root to the tips.** The pigment can decrease little by little towards the tips ([Porter and Fouweather 1975](https://library.scconline.org/v026n06/43)). The light does this: after 192 hours under a lamp that imitates the sun, with moisture, the L of brown hair went from 21.2 to 28.6, and the one of red hair, from 22.0 to 25.0, in the Hunter scale ([Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36), Table II).
 - **Between the hair and the beard.** A person with brown hair can have a red beard ([Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/)). No measurement of this difference was found, nor of the one between the hair and the eyebrows.
+
+### What is still not known about the hair
+
+- **How light blond hair is.** Its L* is about 47 in the people of Australia, and 59 to 86 in the locks of 1968 (calculated here from the luminosity). The instruments work in different ways, and it is not known which one is closer to what people see.
+- **The measured colors outside Europe.** The measurements that can be used are almost all of people of European origin. The study with 2,057 people from 23 regions also measured the color, but only its abstract was read ([Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/)).
+- **How much pheomelanin red hair has.** It is a third or a half of the melanin, depending on the study.
+- **The color of each mix of the two pigments.** No study was found that measured both pigments and the color in the same hair, from black to blond and red. There are only models, such as the one that [Blender](https://www.blender.org/manual/en/render/shader_nodes/shader/hair_principled.html) uses to calculate the color of the hair from the melanin.
+- **Whether the thickness changes the color.** In the study in Australia, thicker hair was darker ([Vaughn 2010](https://vuir.vu.edu.au/15540/)), but this does not show that one thing causes the other.
+
+### The sources about the hair
+
+| Source | Published in | What was read |
+|---|---|---|
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text and the supplement |
+| [Arnaud and Boré 1981](https://library.scconline.org/v032n03/41) | Journal of the Society of Cosmetic Chemists | the abstract and the page of Table VII |
+| [Blender](https://www.blender.org/manual/en/render/shader_nodes/shader/hair_principled.html) | its manual | the part about the melanin |
+| [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf) | University of Utah, doctoral thesis | the parts about human hair |
+| [CosmeticsDesign-Europe](https://www.cosmeticsdesign-europe.com/Article/2012/10/02/50-shades-of-grey-Not-quite-as-L-Oreal-study-finds-grey-hair-less-common-than-previously-thought) | a news site | the page |
+| [Den Beste and Moyer 1968](https://library.scconline.org/v019n09/37) | Journal of the Society of Cosmetic Chemists | the main text |
+| [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x) | Journal of the European Academy of Dermatology and Venereology | only the abstract |
+| [Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/) | International Journal of Molecular Sciences | the main text |
+| [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) | Annals of Dermatology | the main text |
+| [Konica Minolta](https://sensing.konicaminolta.asia/?p=2416) | its page about the instrument of Vaughn 2010 | the description of the instrument |
+| [Lasisi et al. 2016](https://www.amnh.org/content/download/410511/5944743/file/Lasisi%20-%202016%20-%20Quantifying%20variation%20in%20human%20scalp%20hair.pdf) | American Journal of Physical Anthropology | the main text |
+| [Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/) | International Journal of Cosmetic Science | only the abstract |
+| [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/traits/haircolor) | its page for the public | the page |
+| [Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/) | BMC Genetics | the main text |
+| [Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf) | National Institute of Justice, final report of a project | the parts about the hair |
+| [Panhard et al. 2012](https://doi.org/10.1111/j.1365-2133.2012.11095.x) | British Journal of Dermatology | nothing: its values come from the news site above |
+| [Porter and Fouweather 1975](https://library.scconline.org/v026n06/39) | Journal of the Society of Cosmetic Chemists | the parts about the color |
+| [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/) | International Journal of Trichology | the main text |
+| [US patent 6,437,863](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6437863) | United States Patent and Trademark Office | Table VI and the text about it |
+| [Vaughn 2010](https://vuir.vu.edu.au/15540/) | Victoria University, doctoral thesis | chapters 3, 4, 5 and 8, without the figures |
+| [Wikipedia](https://en.wikipedia.org/wiki/Black_hair) | a general site | the page |
+| [Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36) | Journal of the Society of Cosmetic Chemists | the parts about the light |
+
+Table I of Den Beste and Moyer 1968 was read on its own page. The other values were copied from the text by an automatic reader, so they should be checked in the source before an important use.
 
 ## Eyes
 
