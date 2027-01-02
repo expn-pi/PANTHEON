@@ -83,7 +83,7 @@ A program that does not have the neutral yet must show the values from -1 to 0 a
 
 ### The other exceptions
 
-- **The melanin of the hair:** the most common hair color is [black](HumanData.md#hair), but 0 does not describe it. This exception exists because black is already obtained with the largest value of `Melanin`, which is 1, whatever the `Hue` of the hair is.
+- **The melanin of the hair:** the most common hair color is [black](HumanData.md#the-most-common-hair-colors), but 0 does not describe it. This exception exists because black is already obtained with the largest value of `Melanin`, which is 1, whatever the `Hue` of the hair is.
 - **Traits without a scale:** some traits are only listed by name, such as the clothes. Their details may have a scale or not.
 
 ### The combinations

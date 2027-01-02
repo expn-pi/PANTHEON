@@ -41,13 +41,23 @@ The tint is almost the same in all natural hair. What changes is how light and h
 | **The white hairs** | Gray hair is mostly a mix of white hairs and hairs with color | High | [Porter and Fouweather 1975](https://library.scconline.org/v026n06/39), [Tobin 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938584/), [Jo et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029974/) |
 | **The light of the sun** | With time, it makes the hair lighter, and brown hair more than red | Medium: only shown with lamps, in the laboratory | [Wolfram and Albrecht 1987](https://library.scconline.org/v038n03/36) |
 
+### The most common hair colors
+
 | Data | Value | Source |
 |---|---|---|
 | People with black or brown hair | more than 90% of the world | [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/traits/haircolor) |
-| The most common colors among 2,057 people from 23 regions, in a study of 2017 | black and dark brown | [International Journal of Cosmetic Science](https://pubmed.ncbi.nlm.nih.gov/27506896/) |
+| People with black or brown hair, among 6,357 from five countries of Latin America | about 80% | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
+| The most common colors among 2,057 people from 23 regions, judged by eye | black and dark brown | [Lozano et al. 2017](https://pubmed.ncbi.nlm.nih.gov/27506896/) |
 | The most common color alone | black | [Wikipedia](https://en.wikipedia.org/wiki/Black_hair) |
 
-The first two sources count black together with brown. Only Wikipedia, which is a weaker source, puts black alone in the first place.
+The first three sources count black together with brown. Only Wikipedia, which is a weaker source, puts black alone in the first place.
+
+Most of the variety is in people of European origin. In the others, blond and red hair are rare ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)). Two studies counted the colors in groups of European origin, judged by eye. The percentages were calculated here:
+
+| Place | People | Black | Brown | Blond | Red | White |
+|---|---|---|---|---|---|---|
+| Scotland ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)) | 133 | 17% | 47% | 20% | 15% | not counted |
+| Australia ([Vaughn 2010](https://vuir.vu.edu.au/15540/)) | 196 | 5% | 68% | 19% | 7% | 1% |
 
 ## Eyes
 
