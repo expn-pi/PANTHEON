@@ -90,6 +90,40 @@ The names are those of the study, except for the extremes. Where it says "about"
 
 The colors for the screen are approximate. They were calculated here with the illuminant C, because the reference light was not found in the study.
 
+### The hair colors in people and in the industry
+
+In a study in Australia, the color was measured on the heads of 196 people, who were then divided into five groups by the numbers, and not by the name of the color ([Vaughn 2010](https://vuir.vu.edu.au/15540/), Tables 3.2 and 3.5). In CIELAB, L* is how light the color is, from 0 to 100, a* is how red it is, and b* is how yellow. The reference is the light of the screens (D65):
+
+| Group | People | Names given by the researcher | L* | a* | b* |
+|---|---|---|---|---|---|
+| Dark | 86 | 62 dark brown, 16 light brown, 8 black | 30.41 | 1.70 | 1.80 |
+| Medium | 68 | 41 light brown, 15 dark brown, 10 blond, 2 red | 35.46 | 3.22 | 4.82 |
+| Fair | 32 | 29 blond, 3 red | 46.80 | 4.42 | 11.19 |
+| Red | 8 | 8 red | 39.58 | 8.29 | 12.79 |
+| White | 2 | 2 white | 74.62 | 0.26 | 7.57 |
+
+The numbers depend a lot on the instrument:
+
+- The one of this study [adds the shine](https://sensing.konicaminolta.asia/?p=2416), which makes dark hair lighter.
+- In Scotland, with another one, the L* of dark hair went from 16.90 to 29.80 ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)).
+- In a report from the United States, the averages by origin went from 1.32 to 3.52, which is almost black in everyone ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf), Table 4).
+- Photographs are not reliable either: those of the same people of Australia were 31 points lighter than the instrument, on average.
+
+The hair color industry has its own table, made from thousands of samples. It follows the levels written on the boxes of dye, from 1, black, to 10, the lightest blond. Its L, of the Hunter scale, is also how light the color is ([US patent 6,437,863](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6437863), Table VI):
+
+| Level | Color | L |
+|---|---|---|
+| 1 | black | 0 to 14 |
+| 2 and 3 | dark brown | 14 to 19 |
+| 4 | brown | 19 to 22 |
+| 5 | medium brown | 22 to 27 |
+| 6 | medium blond | 27 to 31 |
+| 7 | light blond | 31 to 36 |
+| 8 | lighter blond | 36 to 40 |
+| 9 and 10 | the lightest blond | 40 to 80 |
+
+Each level goes from cool to warm, and very warm hair is called red. Gray hair has its own rows: L from 23 to 27 when it is 40% to 60% gray, and from 27 to 50 when it is 70% to 90%. The patent does not say whether all the samples were natural.
+
 ## Eyes
 
 Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
