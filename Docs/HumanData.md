@@ -124,6 +124,33 @@ The hair color industry has its own table, made from thousands of samples. It fo
 
 Each level goes from cool to warm, and very warm hair is called red. Gray hair has its own rows: L from 23 to 27 when it is 40% to 60% gray, and from 27 to 50 when it is 70% to 90%. The patent does not say whether all the samples were natural.
 
+### The pigment of the hair
+
+From black to blond, the color depends mostly on how much melanin there is, and little on its type. This is the conclusion of [Borges 2001](https://collections.lib.utah.edu/dl_files/72/01/7201f61281aed155eb4ff88d43f95d448c3f53eb.pdf), with 44 people, and other studies agree ([Vaughn 2010](https://vuir.vu.edu.au/15540/), [Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x), [Itou et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6696507/)):
+
+| Hair | Melanin, in % of the hair | Part of it that is pheomelanin |
+|---|---|---|
+| Black | 2 | about 1% |
+| Brown | 1.1 | about 5% |
+| Blond | 0.06 | about 5% |
+| Red | 0.3 | about 33% |
+| Without pigment | 0 | – |
+
+The amounts are of hair from Japan, Italy, Scandinavia and Ireland, in this order ([Arnaud and Boré 1981](https://library.scconline.org/v032n03/41), Table VII). The parts are averages of the 44 people.
+
+Red hair is the least certain. Another study found about the same amount of the two types in it ([Ito and Wakamatsu 2011](https://doi.org/10.1111/j.1468-3083.2011.04278.x)), and the first column may leave out part of its pheomelanin.
+
+These are the averages by origin, in each milligram of hair ([Lasisi et al. 2016](https://www.amnh.org/content/download/410511/5944743/file/Lasisi%20-%202016%20-%20Quantifying%20variation%20in%20human%20scalp%20hair.pdf), Table 2):
+
+| Origin of the people | People | Melanin |
+|---|---|---|
+| Africa | 18 | 23.21 µg |
+| African Diaspora | 13 | 23.75 µg |
+| Asia | 12 | 20.28 µg |
+| Europe | 17 | 8.07 µg |
+
+10 µg in each milligram are 1%, so the value of Asia is the same as the one of the black hair from Japan.
+
 ## Eyes
 
 Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
