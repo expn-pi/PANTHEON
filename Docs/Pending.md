@@ -1,6 +1,6 @@
 # Pending items
 
-Updated on 2026-12-31. These 13 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
+Updated on 2027-01-01. These 14 subjects are what the documentation of this repository should have (decision). Each one says what exists and what is missing.
 
 ## For people in general
 
@@ -18,6 +18,12 @@ Updated on 2026-12-31. These 13 subjects are what the documentation of this repo
 ### 3. Privacy policy and terms of use
 
 - Only the policy of PANTHEON Yetziat exists, in `Translators/Yetziat/Privacy.md` (fact). Each new app will need its own, and the accounts will need terms of use.
+
+### 14. The page on the web
+
+- A page published by GitHub Pages, which also serves as a portfolio (decision). It is free for public repositories, and runs JavaScript, which the `.md` files on GitHub do not (fact).
+- Its first content is the eye that changes color with three controls (decision). It already exists, in `Docs/EyeColors.html` (fact).
+- To decide: whether it shows only the system or also the other projects of the author, and in which repository it stays.
 
 ## The notation
 
@@ -39,7 +45,10 @@ Updated on 2026-12-31. These 13 subjects are what the documentation of this repo
 - What -1, 0 and 1 mean, and how some traits must look with them, is in `Docs/Notation.md` (fact). The data about real people behind those rules is in `Docs/HumanData.md`, with the sources (fact).
 - **Example characters for `Muscles`**, like those that `Fat` already has (decision). The author wants to check each one.
 - **New data for the colors of the body.** The data is first only collected, in `Docs/HumanData.md`, by the rules at its beginning. Then, for each color, it is decided how to describe it: with a scale from -1 to 1 or with another kind of information. Only after that are the tables of the notation revised, still with room for the style of each program (decision). The eyes, the hair and the skin do not need the same solution (decision).
-  - **Eyes:** the data was collected (fact). To decide: how to describe them. In the table of the notation, the gray eyes are on the reddish side, and nothing in the data supports this (fact). PANTHEON Zep Tepi is waiting for the new colors (fact).
+  - **Eyes:** described in `Docs/Notation.md`, with `Melanin`, `Saturation` and `Scattering` (decision). What is left is to improve the colors of the tables, when there is an average for each eye color. Researchers may contribute with it one day (hypothesis). What was seen when the tables were compared with the irises of [Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6) (facts):
+    - The tables have about twice the light of the photographs of its second camera.
+    - In that same light, the average brown of East and South Asia is as light as the 0 of the tables, but less orange: `#6D433A`. The 0 was kept (decision).
+    - The higher `Saturation` is, the more the green and the hazel go beyond what was measured.
   - **Hair, and then the skin:** the data still has to be collected, one color at a time (decision). It must say which factors change the color, how much of each one people have, which color results from it, and how the color is distributed in that part of the body (decision). Only the most common variations and the extremes enter, and not what does not show in the color, such as genetics (decision). The measurements of the skin must include the darkest ones (decision).
 - **What the models represent.** The weight and the percentage of body fat of the models of the programs will be estimated from their volume, from the average density of the tissues and from the difference between similar models (decision). The result feeds the conversion table.
 - **A conversion table** (hypothesis), between the scales and what people use to describe each other: meters, kilograms, body fat percentage. It would also explain the scales to those who make programs.
@@ -70,7 +79,7 @@ Updated on 2026-12-31. These 13 subjects are what the documentation of this repo
 
 ### 10. License and use of the name
 
-- What other people may do with the notation, the texts, the name and the logo. This repository has no license yet (fact).
+- What other people may do with the notation, the texts, the example code, the name and the logo. This repository has no license yet (fact).
 
 ## For coherence between the projects
 
