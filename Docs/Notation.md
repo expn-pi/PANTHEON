@@ -176,23 +176,24 @@ For example, when `Fat` goes from 0.236 to 0.8, it covers 0.738 of the way that 
 
 ## The colors of the body
 
-The skin, the hair and the eyes have their own colors: `SkinColor`, `HairColor` and `EyeColor`. Each one has the same two traits:
+The skin, the hair and the eyes have their own colors: `SkinColor`, `HairColor` and `EyeColor`. Each one has its own traits:
 
-- `Melanin` is the amount of pigment. It goes from the lightest color, at -1, to the darkest, at 1.
-- `Hue` is the tint of that pigment. It goes from yellowish, at -1, to reddish, at 1.
+- `Melanin`, in all of them, is the amount of pigment. It goes from the least, at -1, to the most, at 1.
+- `Hue`, in the skin and in the hair, is the tint of that pigment. It goes from yellowish, at -1, to reddish, at 1.
+- `Saturation` and `Scattering`, in the eyes, are explained in [Eyes](#eyes).
 
-For example, these eyes are green:
+For example, these eyes are honey-colored:
 
 ```json
 "EyeColor": {
-  "Melanin": { "Value": "-0.5" },
-  "Hue": { "Value": "-1" }
+  "Melanin": { "Value": "-0.25" },
+  "Saturation": { "Value": "1" }
 }
 ```
 
 The tables have the reference colors. For the values between them, the colors are interpolated.
 
-These colors are approximate. Each program can use similar ones, to suit its lighting and its style. Only the meaning of the values has to stay the same: the eyes of the example are green in every program.
+These colors are approximate. Each program can use similar ones, to suit its lighting and its style. Only the meaning of the values has to stay the same: the eyes of the example are honey-colored in every program.
 
 ### Skin
 
@@ -214,11 +215,60 @@ These colors are approximate. Each program can use similar ones, to suit its lig
 
 ### Eyes
 
-| `Melanin` | `Hue` -1 | `Hue` 0 | `Hue` 1 |
-|---|---|---|---|
-| -1 | `#5C9A97` (blue-green) | `#5A8CB8` (blue) | `#8D99A4` (gray) |
-| -0.5 | `#6F8B45` (green) | `#8B7B4A` (hazel) | `#8C7566` (grayish brown) |
-| 0 | `#976A1F` (amber) | `#6E4524` (brown) | `#7A3A22` (reddish brown) |
-| 1 | `#2B1E0E` (almost black) | `#22130B` (almost black) | `#28100B` (almost black) |
+Three traits describe the color of the iris. With all of them at 0, the eyes are brown, [the most common color in the world](HumanData.md#the-most-common-colors).
 
-With very little pigment, the eyes are blue, and not white like the hair. The row at -0.5 is needed because a direct mix of blue and brown would be gray, instead of green or hazel.
+- `Melanin` is the amount of pigment. From -1 to 1, the eyes go from very light blue to blue, green, hazel, brown, dark brown and almost black.
+- `Saturation` is how vivid the color is. It goes from grayish, at -1, to more vivid than [the eyes that were measured](HumanData.md#the-measured-colors), at 1.
+- `Scattering` is how much the tissue at the front of the iris scatters the light. At -1, little light comes back from it, and the color is deep, because the back of the iris, dark in almost everyone, shows through. At 1, a lot of light comes back, and the color is pale.
+
+`Melanin` alone already gives the best-known colors, so a simple program can interpret only this trait. The other two make variations of each color: blue eyes, for example, are gray with `Saturation` at -1, and light blue with `Scattering` at 1.
+
+The effect of each trait depends on the others, so each combination has its own reference color. For example, with `Saturation` at 1, brown eyes become amber, and those with [almost no pigment](HumanData.md#the-eyes-with-almost-no-melanin) become lilac.
+
+With `Scattering` at -1:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#8A8B92` | `#7E8395` | `#A98187` (almost pink) |
+| -0.75 | `#5C6165` (dark gray) | `#566570` (dark blue) | `#3B5676` |
+| -0.5 | `#525952` | `#555C4C` (dark green) | `#4E5835` |
+| -0.25 | `#4C473C` | `#53462E` | `#795925` |
+| 0 | `#453733` | `#50231A` (reddish brown) | `#692E1D` |
+| 1 | `#120E0D` | `#140B07` (almost black) | `#1B0D07` |
+
+With `Scattering` at 0:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#B2B7B9` | `#A7B9C2` (very light blue) | `#9891B4` (lilac) |
+| -0.75 | `#898C8D` (gray) | `#798B96` (blue) | `#597CA0` (vivid blue) |
+| -0.5 | `#7B807B` | `#788271` (green) | `#6F7C50` (vivid green) |
+| -0.25 | `#726B5E` | `#776443` (hazel) | `#A78142` (honey) |
+| 0 | `#62534A` | `#6E4128` (brown) | `#926029` (amber) |
+| 1 | `#1E1917` | `#22130B` (almost black) | `#2E1A0B` |
+
+With `Scattering` at 1:
+
+| `Melanin` | `Saturation` -1 | `Saturation` 0 | `Saturation` 1 |
+|---|---|---|---|
+| -1 | `#C8CDD0` | `#BECBD2` | `#B9B4CC` |
+| -0.75 | `#B0B4B5` (light gray) | `#A4B6C0` (light blue) | `#89ADCC` |
+| -0.5 | `#A2A7A0` | `#A1A895` (light green) | `#9AA776` |
+| -0.25 | `#9A9382` | `#A28E66` | `#C4A460` (yellowish) |
+| 0 | `#8A7A6D` | `#94623E` (light brown) | `#B98144` |
+| 1 | `#423832` | `#4A3022` (dark brown) | `#5A351C` |
+
+With little pigment, the eyes are blue, and not white like the hair. The rows between -1 and 0 are needed because a direct mix of blue and brown would be gray, instead of green or hazel.
+
+To get a color that is not in the tables, interpolate by each of the three traits, in any order. For example, `Melanin` at -0.6 is 60% of the way from -0.75 to -0.5, so the eyes are blue-green: 40% of the blue and 60% of the green.
+
+The color described is the average of the whole iris. In real eyes, the color [changes from one point to another](HumanData.md#the-ring-around-the-pupil), so a program that shows the face up close can vary the traits inside the iris, as long as the average stays the same. For example:
+
+- a little more `Melanin` around the pupil, for the ring that many green and hazel eyes have;
+- less `Saturation` and more `Scattering` in some of the fibers, which become lighter and grayer than the rest.
+
+For eyes of two different colors, each trait can have an [`Asymmetry`](#the-two-sides). For example, with `Melanin` at -0.375 and its `Asymmetry` at 0.375, the right eye is brown and the left one is blue.
+
+The colors of the tables are estimates, because no study was found with [the average of each eye color](HumanData.md#what-is-still-not-known). They were compared with [the irises of 909 people](HumanData.md#the-measured-colors), without counting the light of the photographs. With `Saturation` from -1 to 0, most of them are almost the same as those of real eyes. The extremes reach or pass the limits of what was measured. The colors may change when there is better data, but the meaning of the values stays the same.
+
+[EyeColors.html](EyeColors.html) is an example in JavaScript, which draws an eye from the three traits. To see it, download the file and open it in a browser.

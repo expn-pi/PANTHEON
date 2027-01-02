@@ -40,7 +40,7 @@ The first two sources count black together with brown. Only Wikipedia, which is 
 
 ## Eyes
 
-Sources checked on 2026-12-31. The list at the end of this section says what was read of each one.
+Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
 
 The color of the eyes is the color of the iris. What changes from one person to another is the melanin in the front of the iris, which has a thin layer at the surface and a thicker tissue behind it. This tissue also scatters the light. When there is little melanin, the scattered light makes the eye look blue, although there is no blue pigment ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). The sources accept this explanation, but none of those that were read measured it in a human iris.
 
@@ -48,13 +48,25 @@ The color of the eyes is the color of the iris. What changes from one person to 
 |---|---|---|---|
 | **The amount of melanin** | From blue, with very little, to dark brown, with a lot | High | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518), [Li et al. 2026](https://doi.org/10.1177/11206721251407025) |
 | **The depth of the melanin** | With the same amount, the iris is brown if most of it is at the surface, and dark gray if most of it is deeper | Medium: only a model shows it | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) |
-| **The ring around the pupil** | Many green and hazel eyes have a ring with more pigment, so what looks like one color from afar is often two | Medium: only judged by eye | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x), [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) |
+| **The ring around the pupil** | Many green and hazel eyes have a ring with more pigment, so what looks like one color from afar is often two | High: judged by eye, and measured in photographs | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x), [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/), [Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6) |
 | **The type of melanin** | Green eyes are linked to pheomelanin, which is yellow to red. For the other colors, the studies disagree | Low | [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518), [Wakamatsu et al. 2008](https://doi.org/10.1111/j.1755-148X.2007.00415.x), [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) |
 
 Two things do not seem to explain the color:
 
 - **The number of pigment cells.** It is similar in blue, hazel and brown eyes: what changes is how much melanin each cell has. Confidence: medium, because the only evidence is the count of the cells under the microscope ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014)).
 - **The layer at the back of the iris.** It is very dark in almost everyone, whatever the color of the eyes. Confidence: medium, because the only measurement of its melanin that was found is of brown eyes ([Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/), [Li et al., preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf)).
+
+### The most common colors
+
+The [American Academy of Ophthalmology](https://www.aao.org/eye-health/tips-prevention/eye-color-unique-as-fingerprint) ranks brown first, with more than half of the world's population. Its page does not say where this number comes from, and a review of the studies found little data outside Europe ([Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001)).
+
+In a study in Canada, 1,450 people described the color of their own eyes ([Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6), Table 4-3):
+
+| Origin of the people | People | Blue, green or gray | Hazel or light brown | Dark brown | Almost black |
+|---|---|---|---|---|---|
+| East Asia | 467 | 0% | 4.5% | 45.4% | 50.1% |
+| South Asia | 364 | 1.6% | 8.2% | 51.9% | 38.2% |
+| Europe | 619 | 56.9% | 23.1% | 19.1% | 1.0% |
 
 ### The amount of melanin
 
@@ -110,6 +122,16 @@ All of these values were judged by eye:
 
 The first two are from the same group of researchers, and do not say how many green and hazel eyes there were. For them, many of these eyes may be blue with a brown ring. The first one also says that many rings were faint or incomplete, and hard to classify.
 
+The difference of color between the part around the pupil and the rest of the iris was also measured, in the [study in Canada that used two cameras](#the-measured-colors) ([Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6), Table 3-2). It is a number called CIEDE2000, in which 1 is barely visible. The averages were calculated here:
+
+| Origin of the people | First camera | Second camera |
+|---|---|---|
+| East Asia | 2.4 | 2.1 |
+| South Asia | 2.9 | 2.4 |
+| Europe | 8.4 | 7.1 |
+
+So the ring is strong in light eyes, which are most of those from Europe, and weak in dark brown ones.
+
 ### The type of melanin
 
 In the iris without the layer at the back, the melanin of green eyes was of the pheomelanin type, and that of eyes between green and blue was mostly eumelanin. Brown eyes did not fit in either of the two, and probably have a mix. Blue eyes always had very little melanin ([Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518)).
@@ -136,34 +158,82 @@ In photographs of 3,087 people in Europe, the parts of the iris with the color o
 | Data | Value | Source |
 |---|---|---|
 | Color of 106 brown, blue and green irises, measured in Spain with a calibrated camera and controlled light, in CIELAB: average, and minimum to maximum | L* 27.57 (10.88 to 47.64), a* 6.33 (-6.43 to 23.65), b* 14.97 (-5.47 to 29.76) | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) |
+| Color of the irises of 205 people with European, South Asian and East Asian ancestry, measured in Canada in photographs checked with a color chart, in CIELAB: minimum to maximum | European: L* 17.63 to 67.08, a* -6.56 to 25.52, b* -14.34 to 37.62. South Asian: L* 10.18 to 44.31, a* -2.86 to 25.42, b* 0.32 to 31.36. East Asian: L* 10.96 to 40.92, a* -2.67 to 24.42, b* 5.73 to 11.12 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) |
 | How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
 | Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 | How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
+| How many numbers are needed to describe the average color of 5,513 irises, in five countries of Latin America | two describe 99.5% of the differences between them | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 
-In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
+In the study of Candille et al. 2012, most eyes are close to blue or to brown, and green and hazel are in between.
+
+The study of Edwards et al. 2012 also says where each color is. In CIELAB, L* is how light the color is, a* goes from green (negative) to red (positive), and b* goes from blue (negative) to yellow (positive):
+
+| | L* | a* | b* |
+|---|---|---|---|
+| Blue | very high | negative | negative |
+| Green | high | negative | close to 0 |
+| Brown | low | positive | positive |
+
+Only a small square in the outer part of each iris was measured, which leaves out the ring around the pupil.
+
+Two other studies used the same model of camera, and measured a slice of each iris, from the pupil to the edge. These are the averages:
+
+| Origin of the people | People | L* | a* | b* |
+|---|---|---|---|---|
+| East Asia | 116 and 352 | 27.0 and 21.9 | 13.7 and 12.8 | 8.2 and 7.2 |
+| South Asia | 188 and 172 | 29.8 and 25.3 | 13.8 and 13.7 | 8.6 and 7.9 |
+| Europe | 235 and 385 | 43.7 and 37.5 | 3.1 and 1.5 | 4.1 and 1.2 |
+| African Americans | not said | 8.54 | 3.37 | 2.26 |
+| Hispanics in the United States | not said | 18.46 | 6.06 | 6.45 |
+
+The first three are from a study in Canada ([Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6)), and the origin is the one of all the grandparents. The camera was replaced during the study, so each cell has two values, and the photographs of the second camera are darker. The averages were calculated here, from those by country in its Table 3-2. The last two are from a study in the United States ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf)), whose light may not be the same.
+
+The study in Canada also has a chart with the color of each iris of the second camera, which are 909 (Figure 3-1). They form an arc: from blue to light brown, and from there to dark brown. L* goes from 14.24 to 53.00, a* from -7.73 to 21.60 and b* from -18.48 to 22.10.
+
+In the two studies in Canada, L*, a* and b* use the light of a flash (D55) as the reference, and not the one of the screens (D65). To show these colors on a screen, the conversion has to use D55.
+
+### The eyes with almost no melanin
+
+Little or no melanin is made by about 1 in 17,000 people ([Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/)). No measurement of the color of their eyes was found, only descriptions:
+
+| Data | Source |
+|---|---|
+| No melanin at all gives colors between light blue and almost pink, and an iris that lets the light through | [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) |
+| A small amount of melanin brings other colors, such as gray, green and brown | [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) |
+| Blue was the color of 62.0% of 92 people studied in Denmark, and 80.2% had irises that let some light through | [Kessel et al. 2021](https://doi.org/10.1080/13816810.2021.1881979) |
+| Blue also comes first for NOAH, an association of these people. Reddish and violet eyes are an effect of the light, which shows the blood vessels at the back of the eye | [NOAH 2020](https://albinism.org/wp-content/uploads/2020/01/NOAH-What-is-Albinism_2020_low-res.pdf) |
 
 ### What is still not known
 
 - **The weight of the melanin in each eye color.** The studies that measured it are not free, and only their abstracts were read.
-- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light.
+- **The average color of each eye color.** No study was found that measured blue, green, hazel, gray, amber and brown eyes separately, with the same instrument and light. The closest one is [the chart of 909 irises](#the-measured-colors), which shows the color of each iris, but not what it is called.
 - **Gray and amber eyes.** Gray is often explained by more collagen in the tissue, but without data ([Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x)). In the model above, it appears without any change in the collagen. Nothing was found about what makes eyes amber.
-- **How much the scattering of light changes from one person to another.** No measurement in human irises was found.
+- **How much the scattering of light changes from one person to another.** No measurement in human irises was found, so the [`Scattering`](Notation.md#eyes) of the notation describes a look, and not a measured amount.
 - **Lipofuscin, or lipochrome**, the yellow pigment that is often mentioned for green, hazel and amber eyes. No proof was found that it colors healthy irises, and the authors of the model did not find any either ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)).
-- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)), but how much it changes the color is not known.
+- **Blood.** In light irises, it leaves a mark on the reflected light ([Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf)). It can be seen in [the eyes with almost no melanin](#the-eyes-with-almost-no-melanin), but how much it changes the color of the others is not known.
+- **The eyes of Africa.** The only average that was found is of African Americans, and the light of its photographs may not be the same as in the other studies ([Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf)).
 
 ### The sources
 
 | Source | Published in | What was read |
 |---|---|---|
-| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text |
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text and the supplement |
+| [American Academy of Ophthalmology](https://www.aao.org/eye-health/tips-prevention/eye-color-unique-as-fingerprint) | its page for the public | the page |
 | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
 | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
+| [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) | American Journal of Physical Anthropology | the main text |
+| [Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6) | University of Toronto, doctoral thesis | the parts about color of chapters 2, 3 and 4 |
+| [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) | Orphanet Journal of Rare Diseases | the parts about the eyes |
 | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
 | [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
+| [Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001) | Forensic Science International: Genetics | only the abstract |
+| [Kessel et al. 2021](https://doi.org/10.1080/13816810.2021.1881979) | Ophthalmic Genetics | only the abstract |
 | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
 | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
 | [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |
+| [NOAH 2020](https://albinism.org/wp-content/uploads/2020/01/NOAH-What-is-Albinism_2020_low-res.pdf) | its document for the public | the parts about the eyes |
+| [Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf) | National Institute of Justice, final report of a project | the parts about the iris |
 | [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf) | Journal of Physical Chemistry B | the main text |
 | [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518) | Experimental Eye Research | only the abstract |
 | [Sturm and Larsson 2009](https://doi.org/10.1111/j.1755-148X.2009.00606.x) | Pigment Cell & Melanoma Research | the main text |
@@ -173,7 +243,7 @@ In the second study, most eyes are close to blue or to brown, and green and haze
 | [Wilkerson et al. 1996](https://doi.org/10.1001/archopht.1996.01100130433014) | Archives of Ophthalmology | only the abstract |
 | [Wollstein et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5327401/) | Scientific Reports | the main text |
 
-The tables of Eagle 1988 and of Lam and Baranoski 2006 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
+The tables of Eagle 1988, Lam and Baranoski 2006 and Edwards 2016 were seen on their own pages. The other values were copied from the text of the pages by an automatic reader, so they should be checked in the source before an important use.
 
 ## Gender
 

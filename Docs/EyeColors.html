@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PANTHEON: the colors of the eyes</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+
+        body {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 16px;
+            font-family: system-ui, sans-serif;
+            line-height: 1.5;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .trait {
+            display: grid;
+            grid-template-columns: 84px 1fr 48px;
+            gap: 12px;
+            align-items: center;
+            margin: 16px 0;
+        }
+
+        .trait output {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1>The colors of the eyes</h1>
+    <p>An example of how to show the eyes of the <a href="https://github.com/expn-pi/PANTHEON/blob/main/Docs/Notation.md#eyes">PANTHEON notation</a>. The meaning of the values is there, and the drawing is only a suggestion.</p>
+
+    <canvas id="eye" width="600" height="400" role="img" aria-label="Drawing of an eye"></canvas>
+    <p id="message" aria-live="polite">Reading the colors from the notation...</p>
+
+    <div class="trait">
+        <label for="melanin">Melanin</label>
+        <input id="melanin" type="range" min="-1" max="1" step="0.05" value="0">
+        <output id="melanin-value" for="melanin">0</output>
+    </div>
+    <div class="trait">
+        <label for="saturation">Saturation</label>
+        <input id="saturation" type="range" min="-1" max="1" step="0.05" value="0">
+        <output id="saturation-value" for="saturation">0</output>
+    </div>
+    <div class="trait">
+        <label for="scattering">Scattering</label>
+        <input id="scattering" type="range" min="-1" max="1" step="0.05" value="0">
+        <output id="scattering-value" for="scattering">0</output>
+    </div>
+
+    <script>
+        // ------------------------------------------------------------------
+        // 1. The reference colors
+        // ------------------------------------------------------------------
+        // They are read from the tables of the notation, so that they are written in only one place.
+        // This is why the page needs the internet, even when the file is opened from a computer.
+
+        const notationAddress = "https://raw.githubusercontent.com/expn-pi/PANTHEON/main/Docs/Notation.md";
+
+        // The values that have a reference color, in the order of the tables.
+        const melaninLevels = [-1, -0.75, -0.5, -0.25, 0, 1];
+        const saturationLevels = [-1, 0, 1];
+        const scatteringLevels = [-1, 0, 1];
+
+        // referenceColors[scattering][melanin][saturation] is a color: [red, green, blue], from 0 to 255.
+        const referenceColors = [];
+
+        async function readReferenceColors() {
+            const response = await fetch(notationAddress);
+            const notation = await response.text();
+
+            const sectionStart = notation.indexOf("### Eyes");
+            let sectionEnd = notation.indexOf("\n#", sectionStart);
+            if (sectionEnd === -1) {
+                sectionEnd = notation.length;
+            }
+            const section = notation.slice(sectionStart, sectionEnd);
+
+            const matches = section.matchAll(/#[0-9A-F]{6}/g);
+            const codes = Array.from(matches);
+            const expectedCount = scatteringLevels.length * melaninLevels.length * saturationLevels.length;
+            if (codes.length !== expectedCount) {
+                throw new Error("The tables have " + codes.length + " colors, instead of " + expectedCount + ".");
+            }
+
+            let next = 0;
+            for (let scattering = 0; scattering < scatteringLevels.length; scattering++) {
+                const table = [];
+                for (let melanin = 0; melanin < melaninLevels.length; melanin++) {
+                    const row = [];
+                    for (let saturation = 0; saturation < saturationLevels.length; saturation++) {
+                        const code = codes[next][0];
+                        const color = codeToColor(code);
+                        row.push(color);
+                        next++;
+                    }
+                    table.push(row);
+                }
+                referenceColors.push(table);
+            }
+        }
+
+        function codeToColor(code) {
+            const red = parseInt(code.slice(1, 3), 16);
+            const green = parseInt(code.slice(3, 5), 16);
+            const blue = parseInt(code.slice(5, 7), 16);
+            return [red, green, blue];
+        }
+
+        function colorToCode(color) {
+            let code = "#";
+            for (let channel = 0; channel < 3; channel++) {
+                const value = Math.round(color[channel]);
+                const digits = value.toString(16);
+                code += digits.padStart(2, "0");
+            }
+            return code.toUpperCase();
+        }
+
+        // ------------------------------------------------------------------
+        // 2. The interpolation
+        // ------------------------------------------------------------------
+        // This is the part that every program needs: from the three values to a color.
+
+        function getEyeColor(melanin, saturation, scattering) {
+            const row = findSegment(melaninLevels, melanin);
+            const column = findSegment(saturationLevels, saturation);
+            const table = findSegment(scatteringLevels, scattering);
+
+            const lessScattering = getTableColor(referenceColors[table.index], row, column);
+            const moreScattering = getTableColor(referenceColors[table.index + 1], row, column);
+            return mixColors(lessScattering, moreScattering, table.fraction);
+        }
+
+        function getTableColor(table, row, column) {
+            const lessMelanin = getRowColor(table[row.index], column);
+            const moreMelanin = getRowColor(table[row.index + 1], column);
+            return mixColors(lessMelanin, moreMelanin, row.fraction);
+        }
+
+        function getRowColor(row, column) {
+            const lessSaturation = row[column.index];
+            const moreSaturation = row[column.index + 1];
+            return mixColors(lessSaturation, moreSaturation, column.fraction);
+        }
+
+        function mixColors(start, end, fraction) {
+            const color = [0, 0, 0];
+            for (let channel = 0; channel < 3; channel++) {
+                const difference = end[channel] - start[channel];
+                color[channel] = start[channel] + difference * fraction;
+            }
+            return color;
+        }
+
+        // Finds the two levels around a value, and how far it is from the first to the second, from 0 to 1.
+        // A value out of the scale becomes the closest end of it.
+        function findSegment(levels, value) {
+            const limitedValue = limit(value, -1, 1);
+
+            let index = 0;
+            while (limitedValue > levels[index + 1]) {
+                index++;
+            }
+
+            const start = levels[index];
+            const end = levels[index + 1];
+            const fraction = (limitedValue - start) / (end - start);
+            return { index: index, fraction: fraction };
+        }
+
+        function limit(value, minimum, maximum) {
+            if (value < minimum) {
+                return minimum;
+            }
+            if (value > maximum) {
+                return maximum;
+            }
+            return value;
+        }
+
+        // ------------------------------------------------------------------
+        // 3. The drawing of the iris
+        // ------------------------------------------------------------------
+        // The values of the character are the average of the iris. Each point of it has values a bit different from them:
+        // more melanin close to the pupil, and fibers with less saturation and more scattering.
+
+        const irisSize = 256;
+        const irisRadius = irisSize / 2;
+        const pupilSize = 0.36; // compared with the iris
+        const pupilColor = 11;
+
+        // Random numbers that are always the same, so that the iris does not change while the color changes.
+        const randomNumbers = [];
+        for (let i = 0; i < 4096; i++) {
+            const number = Math.sin(i * 127.1 + 11.7) * 43758.5453;
+            randomNumbers.push(number - Math.floor(number));
+        }
+
+        // What does not depend on the color is calculated only once, for each pixel.
+        const irisPixels = [];
+        for (let y = 0; y < irisSize; y++) {
+            for (let x = 0; x < irisSize; x++) {
+                addIrisPixel(x, y);
+            }
+        }
+
+        function addIrisPixel(x, y) {
+            const horizontal = (x + 0.5 - irisRadius) / irisRadius;
+            const vertical = (y + 0.5 - irisRadius) / irisRadius;
+            const radius = Math.hypot(horizontal, vertical);
+            if (radius > 1) {
+                return;
+            }
+
+            const angle = Math.atan2(vertical, horizontal) / (2 * Math.PI) + 0.5; // from 0 to 1
+            const depth = (radius - pupilSize) / (1 - pupilSize); // 0 at the pupil, 1 at the white of the eye
+
+            const fibers = getNoise(angle, radius * 4, 72) - 0.5;
+            const thinFibers = getNoise(angle, radius * 8 + 9, 144) - 0.5;
+            const spots = getNoise(angle, radius * 3 + 20, 11) - 0.5;
+
+            // The irregular line that separates the inner part of the iris from the outer one.
+            const linePosition = 0.33 + 0.1 * (getNoise(angle, 3, 26) - 0.5);
+            const lineDistance = (depth - linePosition) / 0.05;
+            const line = Math.exp(-lineDistance * lineDistance);
+            const innerPart = 1 - smooth((depth - linePosition + 0.1) / 0.3);
+
+            const darkBorder = 1 - 0.55 * smooth((depth - 0.8) / 0.2);
+            const pupilShadow = 0.8 + 0.2 * smooth(depth / 0.08);
+            const fiberLight = 0.97 + 0.16 * fibers + 0.14 * thinFibers;
+
+            const pixel = {};
+            pixel.position = 4 * (y * irisSize + x);
+            pixel.melanin = 0.16 * spots + 0.12 * innerPart;
+            pixel.saturation = -0.27 - 0.54 * fibers;
+            pixel.scattering = 0.78 * fibers + 0.36 * thinFibers + 0.24 * line - 0.18 * innerPart;
+            pixel.light = fiberLight * darkBorder * pupilShadow;
+            pixel.isIris = depth > 0;
+            pixel.opacity = limit((1 - radius) * irisRadius, 0, 1);
+            irisPixels.push(pixel);
+        }
+
+        // Noise that turns around the iris: `cells` is how many random numbers there are in each turn.
+        function getNoise(angle, radius, cells) {
+            const cell = Math.floor(angle * cells);
+            const ring = Math.floor(radius);
+            const cellFraction = smooth(angle * cells - cell);
+            const ringFraction = smooth(radius - ring);
+
+            const innerStart = getRandomNumber(cell, ring, cells);
+            const innerEnd = getRandomNumber(cell + 1, ring, cells);
+            const outerStart = getRandomNumber(cell, ring + 1, cells);
+            const outerEnd = getRandomNumber(cell + 1, ring + 1, cells);
+
+            const inner = innerStart + (innerEnd - innerStart) * cellFraction;
+            const outer = outerStart + (outerEnd - outerStart) * cellFraction;
+            return inner + (outer - inner) * ringFraction;
+        }
+
+        function getRandomNumber(cell, ring, cells) {
+            const index = (cell % cells) * 31 + ring * 977;
+            return randomNumbers[index % randomNumbers.length];
+        }
+
+        function smooth(value) {
+            const fraction = limit(value, 0, 1);
+            return fraction * fraction * (3 - 2 * fraction);
+        }
+
+        const irisCanvas = document.createElement("canvas");
+        irisCanvas.width = irisSize;
+        irisCanvas.height = irisSize;
+
+        function drawIris(melanin, saturation, scattering) {
+            const describedColor = getEyeColor(melanin, saturation, scattering);
+
+            // The color of each pixel, and the average of them.
+            const average = [0, 0, 0];
+            let irisCount = 0;
+            for (const pixel of irisPixels) {
+                const pixelMelanin = melanin + pixel.melanin;
+                const pixelSaturation = saturation + pixel.saturation;
+                const pixelScattering = scattering + pixel.scattering;
+                pixel.color = getEyeColor(pixelMelanin, pixelSaturation, pixelScattering);
+
+                if (pixel.isIris) {
+                    irisCount++;
+                    for (let channel = 0; channel < 3; channel++) {
+                        average[channel] += pixel.color[channel];
+                    }
+                }
+            }
+
+            const correction = [0, 0, 0];
+            for (let channel = 0; channel < 3; channel++) {
+                average[channel] /= irisCount;
+                correction[channel] = describedColor[channel] - average[channel];
+            }
+
+            // The pixels are moved together, so that their average is the color of the character.
+            const context = irisCanvas.getContext("2d");
+            const image = context.createImageData(irisSize, irisSize);
+            for (const pixel of irisPixels) {
+                for (let channel = 0; channel < 3; channel++) {
+                    let value = pupilColor;
+                    if (pixel.isIris) {
+                        value = (pixel.color[channel] + correction[channel]) * pixel.light;
+                    }
+                    image.data[pixel.position + channel] = value;
+                }
+                image.data[pixel.position + 3] = 255 * pixel.opacity;
+            }
+            context.putImageData(image, 0, 0);
+        }
+
+        // ------------------------------------------------------------------
+        // 4. The drawing of the rest of the eye
+        // ------------------------------------------------------------------
+        // The skin and the white of the eye change how the color of the iris is seen.
+
+        const eyeCanvas = document.getElementById("eye");
+        const eyeContext = eyeCanvas.getContext("2d");
+
+        function drawEye() {
+            eyeContext.fillStyle = "#CFA184";
+            eyeContext.fillRect(0, 0, 600, 400);
+
+            // The opening of the eye: nothing is drawn outside it until the restore.
+            eyeContext.save();
+            eyeContext.beginPath();
+            traceUpperLid(0);
+            eyeContext.bezierCurveTo(440, 330, 190, 345, 60, 222);
+            eyeContext.clip();
+
+            eyeContext.fillStyle = "#EFEAE4";
+            eyeContext.fillRect(0, 0, 600, 400);
+            eyeContext.drawImage(irisCanvas, 178, 74, 244, 244);
+            drawReflection();
+            drawLidShadow(14);
+            drawLidShadow(26);
+            eyeContext.restore();
+
+            drawLashLine();
+            drawLowerLid();
+            drawFold();
+        }
+
+        function traceUpperLid(distance) {
+            eyeContext.moveTo(60, 222 + distance);
+            eyeContext.bezierCurveTo(170, 62 + distance, 420, 50 + distance, 540, 206 + distance);
+        }
+
+        function drawReflection() {
+            eyeContext.fillStyle = "rgba(255, 255, 255, 0.8)";
+            eyeContext.beginPath();
+            eyeContext.arc(279, 172, 9, 0, 2 * Math.PI);
+            eyeContext.fill();
+        }
+
+        function drawLidShadow(distance) {
+            eyeContext.fillStyle = "rgba(70, 35, 25, 0.16)";
+            eyeContext.beginPath();
+            traceUpperLid(distance);
+            eyeContext.lineTo(600, 0);
+            eyeContext.lineTo(0, 0);
+            eyeContext.fill();
+        }
+
+        function drawLashLine() {
+            eyeContext.lineCap = "round";
+            eyeContext.lineWidth = 11;
+            eyeContext.strokeStyle = "#33211B";
+            eyeContext.beginPath();
+            traceUpperLid(0);
+            eyeContext.stroke();
+        }
+
+        function drawLowerLid() {
+            eyeContext.lineWidth = 4;
+            eyeContext.strokeStyle = "rgba(120, 70, 50, 0.55)";
+            eyeContext.beginPath();
+            eyeContext.moveTo(540, 206);
+            eyeContext.bezierCurveTo(440, 330, 190, 345, 60, 222);
+            eyeContext.stroke();
+        }
+
+        function drawFold() {
+            eyeContext.lineWidth = 5;
+            eyeContext.strokeStyle = "rgba(120, 70, 50, 0.5)";
+            eyeContext.beginPath();
+            eyeContext.moveTo(92, 140);
+            eyeContext.bezierCurveTo(200, 12, 410, 4, 520, 122);
+            eyeContext.stroke();
+        }
+
+        // ------------------------------------------------------------------
+        // 5. The controls
+        // ------------------------------------------------------------------
+
+        const message = document.getElementById("message");
+
+        function readControl(name) {
+            const control = document.getElementById(name);
+            const output = document.getElementById(name + "-value");
+            output.textContent = control.value;
+            return Number(control.value);
+        }
+
+        function update() {
+            const melanin = readControl("melanin");
+            const saturation = readControl("saturation");
+            const scattering = readControl("scattering");
+
+            drawIris(melanin, saturation, scattering);
+            drawEye();
+
+            const color = getEyeColor(melanin, saturation, scattering);
+            message.textContent = "Average color of the iris: " + colorToCode(color);
+        }
+
+        async function start() {
+            try {
+                await readReferenceColors();
+            } catch (error) {
+                message.textContent = "The colors could not be read from the notation. " + error.message;
+                return;
+            }
+
+            for (const control of document.querySelectorAll("input")) {
+                control.addEventListener("input", update);
+            }
+            update();
+        }
+
+        start();
+    </script>
+</body>
+</html>

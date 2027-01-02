@@ -5,7 +5,7 @@ Starting point for Claude to work on this project. The files it refers to are li
 ## The project
 
 Facts, unless marked:
-- This is the repository of the PANTHEON system: `expn-pi/PANTHEON`, on GitHub. It is public, and has no code.
+- This is the repository of the PANTHEON system: `expn-pi/PANTHEON`, on GitHub. It is public, and its only code is an example for the notation, `Docs/EyeColors.html`.
 - It has two missions (decision):
   - to be the main place where people in general learn about the system;
   - to be the reference for the author's other projects, so that what they say about the system stays coherent and does not need to be repeated in each one.
@@ -69,6 +69,7 @@ Decisions, unless marked:
 - This repository holds only:
   - the description of the idea of the system;
   - the notation, and the rules or protocols common to all the programs, so that they understand each other;
+  - small examples that help to implement the notation, such as `Docs/EyeColors.html`;
   - the list of the programs of the system, each with a link and, at most, a short description;
   - the legal documents common to the whole system;
   - the important public documents of each translator, such as its privacy policy. A translator can have its own folder for them, `Translators/<program>/`.
@@ -112,6 +113,7 @@ Decisions:
 |---|---|
 | `README.md` | The presentation, which GitHub shows on the main page: the idea of the system, the list of its programs, its origin and what comes next |
 | `Docs/Notation.md` | The notation: the rules to describe a character in a `.pa` file. A draft, for now |
+| `Docs/EyeColors.html` | An example, in JavaScript, of the colors of the eyes. It reads the tables directly from `Docs/Notation.md`, so it has to be tested when they change |
 | `Docs/HumanData.md` | Data about real people, already used in the notation or still to be used, with the rules to collect it, the sources and the dates |
 | `Docs/Pending.md` | Pending items, among them the documents still to be written |
 | `Translators/Yetziat/Privacy.md` | The privacy policy of PANTHEON Yetziat |
