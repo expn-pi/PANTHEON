@@ -223,7 +223,7 @@ Three traits describe the color of the iris. With all of them at 0, the eyes are
 
 `Melanin` alone already gives the best-known colors, so a simple program can interpret only this trait. The other two make variations of each color: blue eyes, for example, are gray with `Saturation` at -1, and light blue with `Scattering` at 1.
 
-The effect of each trait depends on the others, so each combination has its own reference color. For example, with `Saturation` at 1, brown eyes become amber, and those with almost no pigment become lilac.
+The effect of each trait depends on the others, so each combination has its own reference color. For example, with `Saturation` at 1, brown eyes become amber, and those with [almost no pigment](HumanData.md#the-eyes-with-almost-no-melanin) become lilac.
 
 With `Scattering` at -1:
 

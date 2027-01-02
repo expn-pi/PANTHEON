@@ -162,6 +162,7 @@ In photographs of 3,087 people in Europe, the parts of the iris with the color o
 | How dark the eyes of 468 people in Ireland, Poland, Italy and Portugal are, as a number taken from photographs: median of those who called their eyes blue, green, hazel and brown | 0.69, 1.55, 2.07 and 2.25 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) |
 | Relation of the name of the eye color with how light and how saturated the measured color is, in people of five countries of Latin America | strong with how light it is (r = -0.78), almost none with how saturated it is (r = -0.08) | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 | How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
+| How many numbers are needed to describe the average color of 5,513 irises, in five countries of Latin America | two describe 99.5% of the differences between them | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 
 In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
 
@@ -191,6 +192,17 @@ The study in Canada also has a chart with the color of each iris of the second c
 
 In the two studies in Canada, L*, a* and b* use the light of a flash (D55) as the reference, and not the one of the screens (D65). To show these colors on a screen, the conversion has to use D55.
 
+### The eyes with almost no melanin
+
+Little or no melanin is made by about 1 in 17,000 people ([Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/)). No measurement of the color of their eyes was found, only descriptions:
+
+| Data | Source |
+|---|---|
+| No melanin at all gives colors between light blue and almost pink, and an iris that lets the light through | [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) |
+| A small amount of melanin brings other colors, such as gray, green and brown | [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) |
+| Blue was the color of 62.0% of 92 people studied in Denmark, and 80.2% had irises that let some light through | [Kessel et al. 2021](https://doi.org/10.1080/13816810.2021.1881979) |
+| Blue also comes first for NOAH, an association of these people. Reddish and violet eyes are an effect of the light, which shows the blood vessels at the back of the eye | [NOAH 2020](https://albinism.org/wp-content/uploads/2020/01/NOAH-What-is-Albinism_2020_low-res.pdf) |
+
 ### What is still not known
 
 - **The weight of the melanin in each eye color.** The studies that measured it are not free, and only their abstracts were read.
@@ -204,19 +216,22 @@ In the two studies in Canada, L*, a* and b* use the light of a flash (D55) as th
 
 | Source | Published in | What was read |
 |---|---|---|
-| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text |
+| [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) | Nature Communications | the main text and the supplement |
 | [American Academy of Ophthalmology](https://www.aao.org/eye-health/tips-prevention/eye-color-unique-as-fingerprint) | its page for the public | the page |
 | [Boldu-Roig et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12020957/) | Investigative Ophthalmology & Visual Science | the main text |
 | [Candille et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485197/) | PLoS ONE | the main text |
 | [Eagle 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC1298824/) | Transactions of the American Ophthalmological Society | the parts about healthy irises |
 | [Edwards et al. 2012](https://doi.org/10.1002/ajpa.21637) | American Journal of Physical Anthropology | the main text |
 | [Edwards 2016](https://utoronto.scholaris.ca/items/e442b2c6-933e-48ef-af0a-8caa6db6e9e6) | University of Toronto, doctoral thesis | the parts about color of chapters 2, 3 and 4 |
+| [Grønskov et al. 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211462/) | Orphanet Journal of Rare Diseases | the parts about the eyes |
 | [Herrera et al. 2008](https://core.ac.uk/download/41765109.pdf) | Workshop on Colorimetry and Color Imaging | the main text |
 | [Imesch et al. 1996](https://pubmed.ncbi.nlm.nih.gov/8602783/) | Archives of Ophthalmology | only the abstract |
 | [Katsara and Nothnagel 2019](https://doi.org/10.1016/j.fsigen.2019.01.001) | Forensic Science International: Genetics | only the abstract |
+| [Kessel et al. 2021](https://doi.org/10.1080/13816810.2021.1881979) | Ophthalmic Genetics | only the abstract |
 | [Lam and Baranoski 2006](http://www.npsg.uwaterloo.ca/resources/docs/eg06.pdf) | Computer Graphics Forum | the main text |
 | [Larsson et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3155193/) | American Journal of Human Genetics | the main text |
 | [Li et al. 2026](https://doi.org/10.1177/11206721251407025) | European Journal of Ophthalmology | only the abstract, and the main text of its [preprint](https://www.researchsquare.com/article/rs-5379311/latest.pdf) |
+| [NOAH 2020](https://albinism.org/wp-content/uploads/2020/01/NOAH-What-is-Albinism_2020_low-res.pdf) | its document for the public | the parts about the eyes |
 | [Norton 2019](https://www.ojp.gov/pdffiles1/nij/grants/252861.pdf) | National Institute of Justice, final report of a project | the parts about the iris |
 | [Peles et al. 2009](https://nemanich.physics.asu.edu/sites/default/files/2021-12/jp904138n.pdf) | Journal of Physical Chemistry B | the main text |
 | [Prota et al. 1998](https://doi.org/10.1006/exer.1998.0518) | Experimental Eye Research | only the abstract |
