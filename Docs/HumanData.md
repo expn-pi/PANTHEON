@@ -59,6 +59,37 @@ Most of the variety is in people of European origin. In the others, blond and re
 | Scotland ([Mengel-From et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2810292/)) | 133 | 17% | 47% | 20% | 15% | not counted |
 | Australia ([Vaughn 2010](https://vuir.vu.edu.au/15540/)) | 196 | 5% | 68% | 19% | 7% | 1% |
 
+### The measured hair colors
+
+The study that describes the colors best measured 26 locks of natural hair, chosen to go from black to white and from ashen blond to bright red. Its instrument separated the shine, so these are the colors of the hair alone ([Den Beste and Moyer 1968](https://library.scconline.org/v019n09/37)). The authors compared them with two older studies, and the three cover about the same range.
+
+Each color has three numbers:
+
+- **The luminosity** is how light the color is. It goes from about 2% to 90%.
+- **The purity** is how saturated it is. It goes from about 10% to nearly 60%.
+- **The dominant wavelength** is the tint. It goes from 581 to 606 nm, which is an orange yellow, and most locks are between 586 and 588 nm.
+
+So the tint is almost always the same, and the other two numbers separate the colors. The more purity, the warmer the hair: the red ones have the most, and the black and the white ones have the least.
+
+| Hair | Luminosity | Purity | Dominant wavelength | On a screen |
+|---|---|---|---|---|
+| Black, the darkest | 1.8% | about 13% | 596 nm | `#2C2220` |
+| Dark brown | 5.1% | 32.5% | 587 nm | `#503C2E` |
+| Dark ashen brown | 6.6% | 33.2% | 587 nm | `#5B4435` |
+| Dark warm brown | 7.3% | 39.8% | 591 nm | `#674434` |
+| Ashen brown | 10.7% | 31% | 588 nm | `#725646` |
+| Warm blond | 23.3% | 38.7% | 586 nm | `#A57C5C` |
+| Ashen blond | 26.8% | 33.1% | 584 nm | `#A98769` |
+| Light blond | 68.2% | 25.1% | 586 nm | `#FCCFB0` |
+| White, the lightest | 90% | about 14% | 588 nm | `#FFEDDB` |
+| Dark red | 8.3% | 49.9% | 590 nm | `#714830` |
+| Light red | 18.8% | about 46% | 587 nm | `#9C6E4C` |
+| The most saturated red | 7.8% | about 59% | 594 nm | `#774028` |
+
+The names are those of the study, except for the extremes. Where it says "about", the purity was read from the position of a point in its Table I. For the most saturated red, its Table V says 46%.
+
+The colors for the screen are approximate. They were calculated here with the illuminant C, because the reference light was not found in the study.
+
 ## Eyes
 
 Sources checked on 2026-12-31 and 2027-01-01. The list at the end of this section says what was read of each one.
