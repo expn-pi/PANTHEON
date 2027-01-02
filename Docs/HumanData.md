@@ -164,7 +164,7 @@ In photographs of 3,087 people in Europe, the parts of the iris with the color o
 | How many numbers are needed to describe the light reflected by 100 irises | three describe 99.21% of the differences between them | [Vilaseca et al. 2008](https://www.cd6.upc.edu/content/cd6_upload/contribucions/201103091349153846794514d77774be51ab.pdf) |
 | How many numbers are needed to describe the average color of 5,513 irises, in five countries of Latin America | two describe 99.5% of the differences between them | [Adhikari et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341102/) |
 
-In the second study, most eyes are close to blue or to brown, and green and hazel are in between.
+In the study of Candille et al. 2012, most eyes are close to blue or to brown, and green and hazel are in between.
 
 The study of Edwards et al. 2012 also says where each color is. In CIELAB, L* is how light the color is, a* goes from green (negative) to red (positive), and b* goes from blue (negative) to yellow (positive):
 
